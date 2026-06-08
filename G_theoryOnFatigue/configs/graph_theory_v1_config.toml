@@ -1,0 +1,75 @@
+analysis_name = "graph_theory_on_fatigue_v1"
+root_dir = "D:\\27004\\Fatigue_Experiment_Data"
+project_dir = "D:\\27004\\Fatigue_Experiment_Data\\G_theoryOnFatigue"
+
+[source]
+v1_config = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_analysis_v1_config.toml"
+session_plan = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_v1\\eeg_v1_session_plan.csv"
+epoch_plan = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_v1\\eeg_v1_epoch_plan.csv"
+inventory = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_inventory\\eeg_file_inventory.csv"
+frequency_epoch_features = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_v1\\features_v1\\eeg_v1_epoch_features.csv"
+entropy_epoch_features = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_v1\\features_v1\\eeg_v1_entropy_epoch_features.csv"
+behavior_recovery_deltas = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\behavior_trends\\behavior_recovery_deltas.csv"
+
+[output]
+processed_dir = "D:\\27004\\Fatigue_Experiment_Data\\G_theoryOnFatigue\\data\\processed"
+preprocessed_dir = "D:\\27004\\Fatigue_Experiment_Data\\G_theoryOnFatigue\\data\\preprocessed"
+
+[inclusion]
+main_statuses = ["ready_main"]
+sensitivity_statuses = ["ready_main", "ready_sensitivity"]
+min_clean_epochs = 3
+
+[epoch]
+length_seconds = 30
+
+[bands]
+theta = [4.0, 8.0]
+alpha = [8.0, 13.0]
+beta = [13.0, 30.0]
+
+[connectivity]
+primary_method = "debiased_wpli"
+secondary_method = "wpli"
+aggregation = "median"
+raw_access_required = true
+
+[graph]
+primary_density = 0.20
+density_sweep = [0.15, 0.20, 0.25, 0.30]
+metrics = [
+  "global_efficiency",
+  "local_efficiency",
+  "clustering_coefficient",
+  "characteristic_path_length",
+  "node_strength",
+  "nodal_efficiency",
+  "degree_centrality",
+]
+
+[graph_roi_nodes]
+frontal = ["Fz", "F1", "F2", "F3", "F4", "FC1", "FC2", "FC3", "FC4"]
+central = ["Cz", "C1", "C2", "C3", "C4", "CP1", "CP2", "CP3", "CP4"]
+parieto_occipital = ["Pz", "P1", "P2", "P3", "P4", "PO3", "PO4", "POz", "O1", "Oz", "O2"]
+
+[dynamic_roi]
+features = [
+  "theta",
+  "alpha",
+  "beta",
+  "theta_over_alpha",
+  "theta_over_beta",
+  "sample_entropy",
+]
+key_features = [
+  "alpha",
+  "theta_over_beta",
+  "beta",
+  "sample_entropy",
+]
+key_rois = [
+  "frontal",
+  "central",
+  "parieto_occipital",
+  "midline",
+]

@@ -1,0 +1,16 @@
+﻿subject,condition_count,status_list,overlap_files,mean_coverage,connectivity_priority,rest_behavior_files,rest_rounds,rest_behavior_complete,exercise_behavior_files,exercise_rounds,exercise_behavior_complete,rest_eeg_segments,rest_eeg_session_status,rest_key_window_coverage_ratio,rest_candidate_epochs,exercise_eeg_segments,exercise_eeg_session_status,exercise_key_window_coverage_ratio,exercise_candidate_epochs,pair_status,priority,next_action
+Subject_03ysn+,2,['ready_main'],2.vhdr | s.vhdr,0.9036994238737475,highest,4,1;2;3;4,True,4,1;2;3;4,True,2,ready_main,0.807398847747495,48,1,ready_main,1.0,60,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_04fy+,2,['ready_main'],1.vhdr | s1.vhdr; s2.vhdr; s3.vhdr,0.9465551409939883,highest,4,1;2;3;4,True,4,1;2;3;4,True,1,ready_main,1.0,60,4,ready_main,0.8931102819879765,53,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_07qkz+,2,['ready_main'],1.vhdr | s.vhdr; s2.vhdr; s1.vhdr,0.9174511440941715,highest,4,1;2;3;4,True,4,1;2;3;4,True,1,ready_main,1.0,60,4,ready_main,0.8349022881883429,50,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_11gzc+,2,['ready_main'],2.vhdr | s2.vhdr,0.9936869950549878,highest,4,1;2;3;4,True,4,1;2;3;4,True,2,ready_main,1.0,60,2,ready_main,0.9873739901099756,59,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_12wgl+,2,['ready_main'],s.vhdr | s1.vhdr,1.0,highest,4,1;2;3;4,True,4,1;2;3;4,True,1,ready_main,1.0,60,1,ready_main,1.0,60,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_01gtz,1,['ready_main'],Untitled2.vhdr,1.0,low,4,1;2;3;4,True,0,,False,3,ready_main,1.0,58,0,,,0,missing_exercise_session,highest,优先补运动条件
+Subject_02zbh,1,['ready_main'],1.vhdr,0.93630679263075,low,4,1;2;3;4,True,0,,False,1,ready_main,0.93630679263075,51,1,,,0,missing_exercise_session,highest,优先补运动条件
+Subject_05hjz,1,['ready_main'],1.vhdr,1.0,low,4,1;2;3;4,True,0,,False,1,ready_main,1.0,54,0,,,0,missing_exercise_session,highest,优先补运动条件
+Subject_06kzk,1,['ready_main'],1.vhdr,1.0,low,4,1;2;3;4,True,0,,False,1,ready_main,1.0,60,0,,,0,missing_exercise_session,highest,优先补运动条件
+Subject_08lj++,2,['ready_sensitivity'],1.vhdr | s1.vhdr; s2.vhdr; s3.vhdr,0.7804407669993347,low,4,1;2;3;4,True,4,1;2;3;4,True,1,ready_sensitivity,0.7837952133634645,47,4,ready_sensitivity,0.777086320635205,45,paired_ready_with_sensitivity,high,可进入配对敏感性分析，后续优先补强关键窗口
+Subject_09hw,1,['ready_main'],s1.vhdr; s2.vhdr,0.9300277098399596,low,0,,False,4,1;2;3;4,True,0,,,0,3,ready_main,0.9300277098399596,56,missing_rest_session,highest,优先补静息条件
+Subject_10lyr,1,['ready_main'],s.vhdr; s1.vhdr; s2.vhdr,0.941024165389319,low,0,,False,4,1;2;3;4,True,0,,,0,4,ready_main,0.941024165389319,54,missing_rest_session,highest,优先补静息条件
+Subject_13xzh,1,['ready_main'],s1.vhdr,1.0,low,0,,False,4,1;2;3;4,True,0,,,0,1,ready_main,1.0,60,missing_rest_session,highest,优先补静息条件
+Subject_14yyw,1,['ready_main'],s.vhdr; s1.vhdr,0.93499483522268,low,0,,False,4,1;2;3;4,True,0,,,0,2,ready_main,0.93499483522268,55,missing_rest_session,highest,优先补静息条件
+Subject_15tsc,1,['ready_main'],s1.vhdr; S2.vhdr,0.9769361869959096,low,0,,False,4,1;2;3;4,True,0,,,0,3,ready_main,0.9769361869959096,58,missing_rest_session,highest,优先补静息条件

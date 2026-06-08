@@ -1,0 +1,5 @@
+﻿stage,session_n,sp_fatigue_score_mean,sp_fatigue_score_median,sp_fatigue_score_valid_n,pvt_rt_median_ms_mean,pvt_rt_median_ms_median,pvt_rt_median_ms_valid_n,nback_rt_median_ms_mean,nback_rt_median_ms_median,nback_rt_median_ms_valid_n,stroop_rt_median_ms_mean,stroop_rt_median_ms_median,stroop_rt_median_ms_valid_n
+baseline,21,1.8095238095238095,2.0,21,263.45238095238096,265.0,21,813.9761904761905,783.0,21,937.7857142857143,959.0,21
+fatigue_1,21,2.7142857142857144,3.0,21,268.14285714285717,274.0,21,758.8333333333334,765.5,21,901.9047619047619,917.0,21
+fatigue_2,21,4.0476190476190474,4.0,21,281.6190476190476,286.0,21,715.7380952380952,749.5,21,918.3095238095239,951.0,21
+post_intervention,21,2.6666666666666665,3.0,21,269.0,265.0,21,710.8095238095239,681.0,21,924.547619047619,882.5,21

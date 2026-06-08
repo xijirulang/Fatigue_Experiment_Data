@@ -1,0 +1,26 @@
+.conda/
+.runtime/
+__pycache__/
+*.py[cod]
+
+# IDE / notebook noise
+.ipynb_checkpoints/
+.vscode/
+
+# Local git metadata backups or temp files
+*.tmp
+*.temp
+~$*
+
+# Raw subject/test data should stay out of version control
+Subject_*/
+Test_*/
+Subject_0# - 副本*/
+
+# Common large binary exports that can be regenerated if needed
+*.eeg
+*.dat
+*.fdt
+
+# Keep generated analysis outputs tracked by default.
+# If the repo later becomes too large, we can narrow this further.

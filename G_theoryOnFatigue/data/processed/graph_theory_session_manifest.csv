@@ -1,0 +1,20 @@
+﻿subject,condition,session_status,in_paired_main,window_start_iso,window_end_iso,window_duration_s,coverage_ratio,candidate_epoch_count,overlap_files
+Subject_01gtz,rest,ready_main,False,2026-05-19 10:56:41.052000,2026-05-19 11:26:06.287000,1765.235,1.0,58,Untitled2.vhdr
+Subject_02zbh,rest,ready_main,False,2026-05-19 20:21:01.474000,2026-05-19 20:48:33.691000,1652.217,0.93630679263075,51,1.vhdr
+Subject_03ysn+,exercise,ready_main,True,2026-05-21 20:26:33.346000,2026-05-21 20:56:46.369000,1813.023,1.0,60,s.vhdr
+Subject_03ysn+,rest,ready_main,True,2026-05-20 21:31:57.350000,2026-05-20 22:02:14.660000,1817.31,0.807398847747495,48,2.vhdr
+Subject_04fy+,exercise,ready_main,True,2026-05-25 11:10:45.290000,2026-05-25 11:40:51.750000,1806.46,0.8931102819879765,53,s1.vhdr; s2.vhdr; s3.vhdr
+Subject_04fy+,rest,ready_main,True,2026-05-21 11:42:40.621000,2026-05-21 12:12:53.942000,1813.321,1.0,60,1.vhdr
+Subject_05hjz,rest,ready_main,False,2026-05-22 11:09:50.651000,2026-05-22 11:37:15.133000,1644.482,1.0,54,1.vhdr
+Subject_06kzk,rest,ready_main,False,2026-05-22 20:23:21.856000,2026-05-22 20:53:35.254000,1813.398,1.0,60,1.vhdr
+Subject_07qkz+,exercise,ready_main,True,2026-05-24 11:24:34.198000,2026-05-24 11:54:51.225000,1817.027,0.8349022881883429,50,s.vhdr; s2.vhdr; s1.vhdr
+Subject_07qkz+,rest,ready_main,True,2026-05-23 11:53:41.266000,2026-05-23 12:23:57.043000,1815.777,1.0,60,1.vhdr
+Subject_09hw,exercise,ready_main,False,2026-05-25 20:18:39.249000,2026-05-25 20:48:59.541000,1820.292,0.9300277098399597,56,s1.vhdr; s2.vhdr
+Subject_10lyr,exercise,ready_main,False,2026-05-26 11:15:47.101000,2026-05-26 11:45:54.231000,1807.13,0.941024165389319,54,s.vhdr; s1.vhdr; s2.vhdr
+Subject_11gzc+,exercise,ready_main,True,2026-05-27 11:27:43.574000,2026-05-27 11:57:52.063000,1808.489,0.9873739901099757,59,s2.vhdr
+Subject_11gzc+,rest,ready_main,True,2026-05-29 11:23:21.885000,2026-05-29 11:53:31.904000,1810.019,1.0,60,2.vhdr
+Subject_12wgl+,exercise,ready_main,True,2026-05-26 20:10:58.065000,2026-05-26 20:41:08.724000,1810.659,1.0,60,s1.vhdr
+Subject_12wgl+,rest,ready_main,True,2026-05-29 20:03:25.761000,2026-05-29 20:33:44.792000,1819.031,1.0,60,s.vhdr
+Subject_13xzh,exercise,ready_main,False,2026-05-28 11:12:12.784000,2026-05-28 11:42:36.376000,1823.592,1.0,60,s1.vhdr
+Subject_14yyw,exercise,ready_main,False,2026-05-28 20:25:55.089000,2026-05-28 20:56:11.237000,1816.148,0.9349948352226801,55,s.vhdr; s1.vhdr
+Subject_15tsc,exercise,ready_main,False,2026-05-30 11:16:19.137000,2026-05-30 11:46:34.535000,1815.398,0.9769361869959095,58,s1.vhdr; S2.vhdr
