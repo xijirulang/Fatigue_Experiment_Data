@@ -1,7 +1,7 @@
-# Graph Theory on Fatigue EEG
+﻿# Graph Theory on Fatigue EEG
 
 This folder is the project workspace for the graph-theory fatigue EEG direction.
-It is intentionally separate from the existing `Anlysis/eeg_v1` outputs while
+It is intentionally separate from the existing `Analysis/eeg_v1` outputs while
 reusing their reviewed session plans, epoch plans, artifact labels, and ROI
 feature tables.
 
@@ -55,3 +55,4 @@ Safe processed-data outputs are written to:
 
 Raw EEG derived outputs, after permission, should also stay under
 `G_theoryOnFatigue/data/processed/`.
+

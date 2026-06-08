@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 from pathlib import Path
 from textwrap import fill
@@ -11,7 +11,7 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 ROOT_DIR = PROJECT_DIR.parent
 PROJECT_FIG_DIR = PROJECT_DIR / "figures"
-ANLYSIS_FIG_DIR = ROOT_DIR / "Anlysis" / "graph_theory_figures"
+Analysis_FIG_DIR = ROOT_DIR / "Analysis" / "graph_theory_figures"
 FONT_PATH = Path(r"C:\Windows\Fonts\simhei.ttf")
 
 
@@ -35,7 +35,7 @@ def font(size: float, weight: str = "normal") -> FontProperties:
 
 def ensure_dirs() -> None:
     PROJECT_FIG_DIR.mkdir(parents=True, exist_ok=True)
-    ANLYSIS_FIG_DIR.mkdir(parents=True, exist_ok=True)
+    Analysis_FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def wrap_text(text: str, width: int) -> str:
@@ -128,7 +128,7 @@ def add_arrow(
 
 def save(fig: plt.Figure, stem: str) -> list[Path]:
     paths = []
-    for out_dir in [PROJECT_FIG_DIR, ANLYSIS_FIG_DIR]:
+    for out_dir in [PROJECT_FIG_DIR, Analysis_FIG_DIR]:
         for suffix in [".png", ".svg", ".pdf"]:
             path = out_dir / f"{stem}{suffix}"
             kwargs = {"bbox_inches": "tight", "pad_inches": 0.08}
@@ -162,7 +162,7 @@ def write_manifest(paths: list[Path]) -> None:
         "构建通道级图并汇总脑区边；最后进行配对比较、固定节点和密度阈值敏感性分析，"
         "并与行为恢复量进行探索性耦合。"
     )
-    for out_dir in [PROJECT_FIG_DIR, ANLYSIS_FIG_DIR]:
+    for out_dir in [PROJECT_FIG_DIR, Analysis_FIG_DIR]:
         manifest = out_dir / "figure_manifest.md"
         existing = manifest.read_text(encoding="utf-8-sig") if manifest.exists() else "# Graph Theory Figure Manifest\n\n"
         if "processing_workflow_graph_theory_eeg" not in existing:
@@ -308,3 +308,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

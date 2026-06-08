@@ -1,4 +1,4 @@
-# Current Status
+﻿# Current Status
 
 ## Workspace Status
 
@@ -195,7 +195,7 @@ Generated from processed CSV outputs only.
 Figure directories:
 
 - `G_theoryOnFatigue/figures`
-- `Anlysis/graph_theory_figures`
+- `Analysis/graph_theory_figures`
 
 Figures:
 
@@ -214,3 +214,4 @@ Supporting files:
 Script:
 
 - `G_theoryOnFatigue/scripts/make_graph_theory_figures.py`
+

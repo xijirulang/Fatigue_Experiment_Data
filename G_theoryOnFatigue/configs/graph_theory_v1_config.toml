@@ -1,15 +1,15 @@
-analysis_name = "graph_theory_on_fatigue_v1"
+﻿analysis_name = "graph_theory_on_fatigue_v1"
 root_dir = "D:\\27004\\Fatigue_Experiment_Data"
 project_dir = "D:\\27004\\Fatigue_Experiment_Data\\G_theoryOnFatigue"
 
 [source]
-v1_config = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_analysis_v1_config.toml"
-session_plan = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_v1\\eeg_v1_session_plan.csv"
-epoch_plan = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_v1\\eeg_v1_epoch_plan.csv"
-inventory = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_inventory\\eeg_file_inventory.csv"
-frequency_epoch_features = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_v1\\features_v1\\eeg_v1_epoch_features.csv"
-entropy_epoch_features = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\eeg_v1\\features_v1\\eeg_v1_entropy_epoch_features.csv"
-behavior_recovery_deltas = "D:\\27004\\Fatigue_Experiment_Data\\Anlysis\\behavior_trends\\behavior_recovery_deltas.csv"
+v1_config = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_analysis_v1_config.toml"
+session_plan = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1\\eeg_v1_session_plan.csv"
+epoch_plan = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1\\eeg_v1_epoch_plan.csv"
+inventory = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_inventory\\eeg_file_inventory.csv"
+frequency_epoch_features = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1\\features_v1\\eeg_v1_epoch_features.csv"
+entropy_epoch_features = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1\\features_v1\\eeg_v1_entropy_epoch_features.csv"
+behavior_recovery_deltas = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\behavior_trends\\behavior_recovery_deltas.csv"
 
 [output]
 processed_dir = "D:\\27004\\Fatigue_Experiment_Data\\G_theoryOnFatigue\\data\\processed"
@@ -73,3 +73,4 @@ key_rois = [
   "parieto_occipital",
   "midline",
 ]
+

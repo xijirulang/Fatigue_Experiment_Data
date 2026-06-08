@@ -1,0 +1,53 @@
+﻿analysis_name = "eeg_v1_recovery_roi"
+root_dir = "D:\\27004\\Fatigue_Experiment_Data"
+inventory_csv = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_inventory\\eeg_file_inventory.csv"
+alignment_csv = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_inventory\\eeg_behavior_alignment.csv"
+output_dir = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1"
+
+[window]
+name = "R3_end_to_R4_start_intervention_window"
+min_coverage_ratio_main = 0.80
+min_coverage_ratio_sensitivity = 0.50
+
+[epoch]
+length_seconds = 30
+overlap_seconds = 0
+min_epochs_required = 3
+
+[filter_profiles.main]
+low_hz = 1.0
+high_hz = 40.0
+
+[filter_profiles.sensitivity]
+low_hz = 0.5
+high_hz = 40.0
+
+[power]
+mode = "relative"
+denominator_band_hz = [1.0, 40.0]
+bands = { theta = [4.0, 8.0], alpha = [8.0, 13.0], beta = [13.0, 30.0] }
+ratios = [
+  ["theta", "alpha"],
+  ["theta", "beta"],
+]
+
+[entropy]
+mode = "sample_entropy"
+signal_band_hz = [1.0, 40.0]
+embedding_dimension = 2
+tolerance_scale = 0.2
+resample_hz = 250.0
+
+[artifact]
+max_bad_channels_per_epoch = 8
+bad_channel_std_mad_multiplier = 6.0
+bad_channel_low_std_scale = 0.10
+epoch_peak_to_peak_uV = 800.0
+epoch_std_uV = 100.0
+
+[roi]
+frontal = ["Fz", "F1", "F2", "F3", "F4", "FC1", "FC2", "FC3", "FC4"]
+central = ["Cz", "C1", "C2", "C3", "C4", "CP1", "CP2", "CP3", "CP4"]
+parieto_occipital = ["Pz", "P1", "P2", "P3", "P4", "PO3", "PO4", "POz", "O1", "Oz", "O2"]
+midline = ["Fz", "Cz", "CPz", "Pz", "POz", "Oz"]
+

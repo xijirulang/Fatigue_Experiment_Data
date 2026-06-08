@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import csv
 import math
@@ -14,7 +14,7 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 ROOT_DIR = PROJECT_DIR.parent
 PROCESSED_DIR = PROJECT_DIR / "data" / "processed"
 PROJECT_FIG_DIR = PROJECT_DIR / "figures"
-ANLYSIS_FIG_DIR = ROOT_DIR / "Anlysis" / "graph_theory_figures"
+Analysis_FIG_DIR = ROOT_DIR / "Analysis" / "graph_theory_figures"
 
 
 PALETTE = {
@@ -49,7 +49,7 @@ SUBJECT_LABELS = {
 
 def ensure_dirs() -> None:
     PROJECT_FIG_DIR.mkdir(parents=True, exist_ok=True)
-    ANLYSIS_FIG_DIR.mkdir(parents=True, exist_ok=True)
+    Analysis_FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def style_axes(ax: plt.Axes) -> None:
@@ -66,7 +66,7 @@ def style_axes(ax: plt.Axes) -> None:
 
 def save_figure(fig: plt.Figure, stem: str) -> list[Path]:
     paths = []
-    for out_dir in [PROJECT_FIG_DIR, ANLYSIS_FIG_DIR]:
+    for out_dir in [PROJECT_FIG_DIR, Analysis_FIG_DIR]:
         for suffix in [".png", ".svg", ".pdf"]:
             path = out_dir / f"{stem}{suffix}"
             kwargs = {"bbox_inches": "tight"}
@@ -295,7 +295,7 @@ def write_manifest(saved: dict[str, list[Path]]) -> None:
             elif path.suffix == ".pdf":
                 lines.append(f"- PDF: `{path}`")
         lines.append("")
-    for out_dir in [PROJECT_FIG_DIR, ANLYSIS_FIG_DIR]:
+    for out_dir in [PROJECT_FIG_DIR, Analysis_FIG_DIR]:
         (out_dir / "figure_manifest.md").write_text("\n".join(lines), encoding="utf-8-sig")
 
 
@@ -320,7 +320,7 @@ def write_captions() -> None:
         "图 X. 5 名配对被试在 alpha 图指标和行为恢复优势上的标准化模式。颜色表示每列内 z 分数，用于展示被试间差异和图论-行为关系的异质性。该图不用于显著性检验，仅作为探索性个体差异展示。",
         "",
     ]
-    for out_dir in [PROJECT_FIG_DIR, ANLYSIS_FIG_DIR]:
+    for out_dir in [PROJECT_FIG_DIR, Analysis_FIG_DIR]:
         (out_dir / "figure_captions_zh.md").write_text("\n".join(lines), encoding="utf-8-sig")
 
 
@@ -350,3 +350,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
