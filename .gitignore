@@ -7,20 +7,21 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 
-# Local git metadata backups or temp files
+# Local temp files
 *.tmp
 *.temp
 ~$*
 
 # Raw subject/test data should stay out of version control
 Subject_*/
-Test_*/
+Subject_00*/
 Subject_0# - 副本*/
+Test_*/
 
 # Common large binary exports that can be regenerated if needed
 *.eeg
 *.dat
 *.fdt
 
-# Keep generated analysis outputs tracked by default.
-# If the repo later becomes too large, we can narrow this further.
+# Keep generated analysis outputs tracked by default for now.
+# We can narrow this later if the repository becomes too large.

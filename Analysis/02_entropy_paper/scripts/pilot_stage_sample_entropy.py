@@ -14,10 +14,12 @@ import pandas as pd
 # 注意：它会读取少量被试的原始 BrainVision EEG，但不会批量读取全部原始 EEG。
 # 每个 subject-condition-stage 最多抽取 3 个 30 秒 epoch，用于观察趋势，不作为最终显著性统计。
 
-ROOT = Path(__file__).resolve().parents[2]
-Analysis_DIR = ROOT / "Analysis"
-OUT_DIR = Analysis_DIR / "sample_entropy_fatigue_assessment"
-sys.path.insert(0, str(Analysis_DIR))
+PAPER_DIR = Path(__file__).resolve().parents[1]
+ANALYSIS_DIR = PAPER_DIR.parent
+ROOT = ANALYSIS_DIR.parent
+DATA_DIR = PAPER_DIR / "data"
+DRAFTS_DIR = PAPER_DIR / "drafts"
+sys.path.insert(0, str(ANALYSIS_DIR))
 
 from eeg_analysis_v1_extract_features import (  # noqa: E402
     CONFIG_PATH,
@@ -34,8 +36,8 @@ from eeg_analysis_v1_extract_features import (  # noqa: E402
 )
 
 
-ALIGNMENT_CSV = Analysis_DIR / "eeg_inventory" / "eeg_behavior_alignment.csv"
-INVENTORY_CSV = Analysis_DIR / "eeg_inventory" / "eeg_file_inventory.csv"
+ALIGNMENT_CSV = ANALYSIS_DIR / "eeg_inventory" / "eeg_behavior_alignment.csv"
+INVENTORY_CSV = ANALYSIS_DIR / "eeg_inventory" / "eeg_file_inventory.csv"
 
 # 选取数据覆盖较完整、已经在主分析中表现较稳定的少量代表性被试。
 SELECTED_SUBJECTS = ["Subject_07qkz+", "Subject_11gzc+", "Subject_12wgl+"]
@@ -387,7 +389,8 @@ def build_markdown(session_df: pd.DataFrame, trend_df: pd.DataFrame, epoch_plan:
 
 def main() -> None:
     """主入口：生成阶段 epoch、计算样本熵、输出趋势表和中文说明。"""
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    DRAFTS_DIR.mkdir(parents=True, exist_ok=True)
     config = load_config(CONFIG_PATH)
     alignment_rows = read_csv_rows(ALIGNMENT_CSV)
     inventory_rows = read_csv_rows(INVENTORY_CSV)
@@ -401,26 +404,26 @@ def main() -> None:
     trend_df = summarize_stage_trends(session_df)
 
     pd.DataFrame(epoch_plan).to_csv(
-        OUT_DIR / "pilot_stage_sample_entropy_epoch_plan.csv",
+        DATA_DIR / "pilot_stage_sample_entropy_epoch_plan.csv",
         index=False,
         encoding="utf-8-sig",
     )
     pd.DataFrame(epoch_features).to_csv(
-        OUT_DIR / "pilot_stage_sample_entropy_epoch_features.csv",
+        DATA_DIR / "pilot_stage_sample_entropy_epoch_features.csv",
         index=False,
         encoding="utf-8-sig",
     )
     session_df.to_csv(
-        OUT_DIR / "pilot_stage_sample_entropy_session_features.csv",
+        DATA_DIR / "pilot_stage_sample_entropy_session_features.csv",
         index=False,
         encoding="utf-8-sig",
     )
     trend_df.to_csv(
-        OUT_DIR / "pilot_stage_sample_entropy_trend_summary.csv",
+        DATA_DIR / "pilot_stage_sample_entropy_trend_summary.csv",
         index=False,
         encoding="utf-8-sig",
     )
-    (OUT_DIR / "pilot_stage_sample_entropy_trend_draft.md").write_text(
+    (DRAFTS_DIR / "pilot_stage_sample_entropy_trend_draft.md").write_text(
         build_markdown(session_df, trend_df, epoch_plan),
         encoding="utf-8-sig",
     )
@@ -428,7 +431,7 @@ def main() -> None:
     print(f"Epochs planned: {len(epoch_plan)}")
     print(f"Epoch feature rows: {len(epoch_features)}")
     print(f"Session feature rows: {len(session_features)}")
-    print(f"Outputs written to: {OUT_DIR}")
+    print(f"Outputs written to: {PAPER_DIR}")
 
 
 if __name__ == "__main__":

@@ -10,25 +10,27 @@ import pandas as pd
 # 本脚本只读取已经生成的汇总 CSV，不读取原始 .eeg、.xls 或 .xlsx 文件。
 # 目的：评估当前已有样本熵结果是否足以回答“连续空管作业疲劳水平”的问题。
 
-ROOT = Path(__file__).resolve().parents[2]
-OUT_DIR = ROOT / "Analysis" / "sample_entropy_fatigue_assessment"
+PAPER_DIR = Path(__file__).resolve().parents[1]
+ANALYSIS_DIR = PAPER_DIR.parent
+ROOT = ANALYSIS_DIR.parent
+DATA_DIR = PAPER_DIR / "data"
+DRAFTS_DIR = PAPER_DIR / "drafts"
 
 ENTROPY_SESSION_CSV = (
-    ROOT / "Analysis" / "eeg_v1" / "features_v1" / "eeg_v1_entropy_session_features.csv"
+    ANALYSIS_DIR / "eeg_v1" / "features_v1" / "eeg_v1_entropy_session_features.csv"
 )
 ENTROPY_EPOCH_CSV = (
-    ROOT / "Analysis" / "eeg_v1" / "features_v1" / "eeg_v1_entropy_epoch_features.csv"
+    ANALYSIS_DIR / "eeg_v1" / "features_v1" / "eeg_v1_entropy_epoch_features.csv"
 )
 ENTROPY_PAIRED_CSV = (
-    ROOT
-    / "Analysis"
+    ANALYSIS_DIR
     / "eeg_v1"
     / "features_v1"
     / "eeg_v1_entropy_paired_subject_deltas.csv"
 )
-BEHAVIOR_STAGE_CSV = ROOT / "Analysis" / "behavior_trends" / "behavior_session_metrics.csv"
+BEHAVIOR_STAGE_CSV = ANALYSIS_DIR / "behavior_trends" / "behavior_session_metrics.csv"
 STAGE_MANIFEST_CSV = (
-    ROOT / "Analysis" / "paper_directions_2026-05-31" / "stage_label_manifest.csv"
+    ANALYSIS_DIR / "paper_directions_2026-05-31" / "stage_label_manifest.csv"
 )
 
 
@@ -275,7 +277,8 @@ def build_draft(
 
 def main() -> None:
     """主入口：读取现有结果、生成统计表和中文初稿。"""
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    DRAFTS_DIR.mkdir(parents=True, exist_ok=True)
 
     session_df = read_csv(ENTROPY_SESSION_CSV)
     epoch_df = read_csv(ENTROPY_EPOCH_CSV)
@@ -289,22 +292,22 @@ def main() -> None:
     recovery_trend = summarize_recovery_epoch_trend(epoch_df)
 
     behavior_stage.to_csv(
-        OUT_DIR / "sample_entropy_behavior_stage_context.csv",
+        DATA_DIR / "sample_entropy_behavior_stage_context.csv",
         index=False,
         encoding="utf-8-sig",
     )
     entropy_summary.to_csv(
-        OUT_DIR / "sample_entropy_recovery_window_summary.csv",
+        DATA_DIR / "sample_entropy_recovery_window_summary.csv",
         index=False,
         encoding="utf-8-sig",
     )
     paired_summary.to_csv(
-        OUT_DIR / "sample_entropy_recovery_paired_direction_summary.csv",
+        DATA_DIR / "sample_entropy_recovery_paired_direction_summary.csv",
         index=False,
         encoding="utf-8-sig",
     )
     recovery_trend.to_csv(
-        OUT_DIR / "sample_entropy_recovery_epoch_trend_summary.csv",
+        DATA_DIR / "sample_entropy_recovery_epoch_trend_summary.csv",
         index=False,
         encoding="utf-8-sig",
     )
@@ -317,12 +320,12 @@ def main() -> None:
         session_df=session_df,
         stage_manifest_df=stage_manifest_df,
     )
-    (OUT_DIR / "sample_entropy_fatigue_assessment_draft.md").write_text(
+    (DRAFTS_DIR / "sample_entropy_fatigue_assessment_draft.md").write_text(
         draft,
         encoding="utf-8-sig",
     )
 
-    print(f"Saved outputs to: {OUT_DIR}")
+    print(f"Saved outputs to: {PAPER_DIR}")
 
 
 if __name__ == "__main__":
