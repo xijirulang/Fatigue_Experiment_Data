@@ -6,7 +6,7 @@ from statistics import mean, median
 
 
 ROOT = Path(r"D:\27004\Fatigue_Experiment_Data")
-OUTPUT_DIR = ROOT / "Analysis" / "behavior_trends"
+OUTPUT_DIR = ROOT / "Analysis" / "01_behavior" / "data"
 STAGE_MAP = {
     1: "baseline",
     2: "fatigue_1",

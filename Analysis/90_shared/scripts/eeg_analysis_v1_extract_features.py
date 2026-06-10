@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 
 
-CONFIG_PATH = Path(r"D:\27004\Fatigue_Experiment_Data\Analysis\eeg_analysis_v1_config.toml")
+CONFIG_PATH = Path(r"D:\27004\Fatigue_Experiment_Data\Analysis\90_shared\eeg_analysis_v1_config.toml")
 
 
 def read_csv_rows(path: Path):

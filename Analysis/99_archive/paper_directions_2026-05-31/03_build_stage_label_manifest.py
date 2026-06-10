@@ -15,7 +15,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT_DIR = SCRIPT_DIR.parents[1]
 ANALYSIS_DIR = ROOT_DIR / "Analysis"
 
-BEHAVIOR_METRICS_CSV = ANALYSIS_DIR / "behavior_trends" / "behavior_session_metrics.csv"
+BEHAVIOR_METRICS_CSV = ANALYSIS_DIR / "01_behavior" / "data" / "behavior_session_metrics.csv"
 OUTPUT_CSV = SCRIPT_DIR / "stage_label_manifest.csv"
 OUTPUT_MD = SCRIPT_DIR / "stage_label_manifest_summary.md"
 

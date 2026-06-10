@@ -17,7 +17,7 @@ ANALYSIS_DIR = ROOT_DIR / "Analysis"
 
 SESSION_FEATURES_CSV = ANALYSIS_DIR / "eeg_v1" / "features_v1" / "eeg_v1_session_features.csv"
 ENTROPY_FEATURES_CSV = ANALYSIS_DIR / "eeg_v1" / "features_v1" / "eeg_v1_entropy_session_features.csv"
-RECOVERY_DELTAS_CSV = ANALYSIS_DIR / "behavior_trends" / "behavior_recovery_deltas.csv"
+RECOVERY_DELTAS_CSV = ANALYSIS_DIR / "01_behavior" / "data" / "behavior_recovery_deltas.csv"
 OUTPUT_CSV = SCRIPT_DIR / "recovery_model_dataset.csv"
 
 

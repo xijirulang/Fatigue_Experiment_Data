@@ -1,7 +1,7 @@
 ﻿analysis_name = "eeg_v1_recovery_roi"
 root_dir = "D:\\27004\\Fatigue_Experiment_Data"
-inventory_csv = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_inventory\\eeg_file_inventory.csv"
-alignment_csv = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_inventory\\eeg_behavior_alignment.csv"
+inventory_csv = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\00_audit\\data\\eeg_file_inventory.csv"
+alignment_csv = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\00_audit\\data\\eeg_behavior_alignment.csv"
 output_dir = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1"
 
 [window]

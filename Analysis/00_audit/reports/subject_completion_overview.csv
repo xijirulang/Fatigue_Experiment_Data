@@ -1,0 +1,16 @@
+﻿subject,rest_behavior_files,rest_rounds,rest_behavior_complete,exercise_behavior_files,exercise_rounds,exercise_behavior_complete,rest_eeg_segments,rest_eeg_session_status,rest_key_window_coverage_ratio,rest_candidate_epochs,exercise_eeg_segments,exercise_eeg_session_status,exercise_key_window_coverage_ratio,exercise_candidate_epochs,pair_status,priority,next_action
+Subject_01gtz,4,1;2;3;4,True,0,,False,3,ready_main,1.0,58,0,,,0,missing_exercise_session,highest,优先补运动条件
+Subject_02zbh,4,1;2;3;4,True,0,,False,1,ready_main,0.93630679263075,51,1,,,0,missing_exercise_session,highest,优先补运动条件
+Subject_03ysn+,4,1;2;3;4,True,4,1;2;3;4,True,2,ready_main,0.807398847747495,48,1,ready_main,1.0,60,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_04fy+,4,1;2;3;4,True,4,1;2;3;4,True,1,ready_main,1.0,60,4,ready_main,0.8931102819879765,53,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_05hjz,4,1;2;3;4,True,0,,False,1,ready_main,1.0,54,0,,,0,missing_exercise_session,highest,优先补运动条件
+Subject_06kzk,4,1;2;3;4,True,0,,False,1,ready_main,1.0,60,0,,,0,missing_exercise_session,highest,优先补运动条件
+Subject_07qkz+,4,1;2;3;4,True,4,1;2;3;4,True,1,ready_main,1.0,60,4,ready_main,0.8349022881883429,50,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_08lj++,4,1;2;3;4,True,4,1;2;3;4,True,1,ready_sensitivity,0.7837952133634645,47,4,ready_sensitivity,0.777086320635205,45,paired_ready_with_sensitivity,high,可进入配对敏感性分析，后续优先补强关键窗口
+Subject_09hw,0,,False,4,1;2;3;4,True,0,,,0,3,ready_main,0.9300277098399597,56,missing_rest_session,highest,优先补静息条件
+Subject_10lyr,0,,False,4,1;2;3;4,True,0,,,0,4,ready_main,0.941024165389319,54,missing_rest_session,highest,优先补静息条件
+Subject_11gzc+,4,1;2;3;4,True,4,1;2;3;4,True,2,ready_main,1.0,60,2,ready_main,0.9873739901099757,59,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_12wgl+,4,1;2;3;4,True,4,1;2;3;4,True,1,ready_main,1.0,60,1,ready_main,1.0,60,paired_ready_main,done_core,可进入配对EEG主分析
+Subject_13xzh,0,,False,4,1;2;3;4,True,0,,,0,1,ready_main,1.0,60,missing_rest_session,highest,优先补静息条件
+Subject_14yyw,0,,False,4,1;2;3;4,True,0,,,0,2,ready_main,0.9349948352226801,55,missing_rest_session,highest,优先补静息条件
+Subject_15tsc,0,,False,4,1;2;3;4,True,0,,,0,3,ready_main,0.9769361869959095,58,missing_rest_session,highest,优先补静息条件

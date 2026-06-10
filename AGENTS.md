@@ -96,7 +96,7 @@ prepare_eeg_runtime_env()
 import mne
 ```
 
-对应 helper：`Analysis/eeg_runtime_env.py`
+对应 helper：`Analysis/90_shared/scripts/eeg_runtime_env.py`
 
 ## Git 管理规则
 

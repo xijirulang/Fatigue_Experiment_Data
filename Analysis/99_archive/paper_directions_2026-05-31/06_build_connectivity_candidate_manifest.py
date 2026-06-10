@@ -16,7 +16,7 @@ ROOT_DIR = SCRIPT_DIR.parents[1]
 ANALYSIS_DIR = ROOT_DIR / "Analysis"
 
 SESSION_PLAN_CSV = ANALYSIS_DIR / "eeg_v1" / "eeg_v1_session_plan.csv"
-AUDIT_CSV = ANALYSIS_DIR / "subject_audit" / "subject_completion_overview.csv"
+AUDIT_CSV = ANALYSIS_DIR / "00_audit" / "reports" / "subject_completion_overview.csv"
 OUTPUT_CSV = SCRIPT_DIR / "connectivity_candidate_manifest.csv"
 OUTPUT_MD = SCRIPT_DIR / "connectivity_candidate_manifest.md"
 

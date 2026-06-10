@@ -7,7 +7,7 @@ from statistics import mean
 
 
 ROOT = Path(r"D:\27004\Fatigue_Experiment_Data")
-OUTPUT_DIR = ROOT / "Analysis" / "eeg_inventory"
+OUTPUT_DIR = ROOT / "Analysis" / "00_audit" / "data"
 STAGE_LABELS = {
     1: "R1_baseline_behavior",
     2: "R2_post_fatigue1_behavior",

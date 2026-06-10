@@ -12,9 +12,9 @@ from matplotlib import font_manager
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-ANALYSIS_DIR = SCRIPT_DIR.parent
+ANALYSIS_DIR = Path(r"D:\27004\Fatigue_Experiment_Data\Analysis")
 ROOT = ANALYSIS_DIR.parent
-sys.path.insert(0, str(ANALYSIS_DIR))
+sys.path.insert(0, str(ANALYSIS_DIR / "90_shared" / "scripts"))
 
 from eeg_runtime_env import prepare_eeg_runtime_env
 

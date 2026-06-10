@@ -16,8 +16,8 @@ from scipy.signal import hilbert
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 ROOT_DIR = PROJECT_DIR.parent
 CONFIG_PATH = PROJECT_DIR / "configs" / "graph_theory_v1_config.toml"
-Analysis_DIR = ROOT_DIR / "Analysis"
-sys.path.insert(0, str(Analysis_DIR))
+ANALYSIS_DIR = ROOT_DIR / "Analysis"
+sys.path.insert(0, str(ANALYSIS_DIR / "90_shared" / "scripts"))
 
 from eeg_analysis_v1_extract_features import (  # noqa: E402
     EEGFileCache,

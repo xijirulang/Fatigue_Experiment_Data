@@ -195,7 +195,7 @@ Generated from processed CSV outputs only.
 Figure directories:
 
 - `G_theoryOnFatigue/figures`
-- `Analysis/graph_theory_figures`
+- `Analysis/03_graph_paper/figures`
 
 Figures:
 
@@ -214,4 +214,5 @@ Supporting files:
 Script:
 
 - `G_theoryOnFatigue/scripts/make_graph_theory_figures.py`
+
 

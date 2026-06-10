@@ -11,7 +11,7 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 ROOT_DIR = PROJECT_DIR.parent
 PROJECT_FIG_DIR = PROJECT_DIR / "figures"
-Analysis_FIG_DIR = ROOT_DIR / "Analysis" / "graph_theory_figures"
+Analysis_FIG_DIR = ROOT_DIR / "Analysis" / "03_graph_paper" / "figures"
 FONT_PATH = Path(r"C:\Windows\Fonts\simhei.ttf")
 
 

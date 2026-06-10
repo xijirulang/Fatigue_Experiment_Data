@@ -19,7 +19,7 @@ ANALYSIS_DIR = PAPER_DIR.parent
 ROOT = ANALYSIS_DIR.parent
 DATA_DIR = PAPER_DIR / "data"
 DRAFTS_DIR = PAPER_DIR / "drafts"
-sys.path.insert(0, str(ANALYSIS_DIR))
+sys.path.insert(0, str(ANALYSIS_DIR / "90_shared" / "scripts"))
 
 from eeg_analysis_v1_extract_features import (  # noqa: E402
     CONFIG_PATH,
@@ -36,8 +36,8 @@ from eeg_analysis_v1_extract_features import (  # noqa: E402
 )
 
 
-ALIGNMENT_CSV = ANALYSIS_DIR / "eeg_inventory" / "eeg_behavior_alignment.csv"
-INVENTORY_CSV = ANALYSIS_DIR / "eeg_inventory" / "eeg_file_inventory.csv"
+ALIGNMENT_CSV = ANALYSIS_DIR / "00_audit" / "data" / "eeg_behavior_alignment.csv"
+INVENTORY_CSV = ANALYSIS_DIR / "00_audit" / "data" / "eeg_file_inventory.csv"
 
 # 选取数据覆盖较完整、已经在主分析中表现较稳定的少量代表性被试。
 SELECTED_SUBJECTS = ["Subject_07qkz+", "Subject_11gzc+", "Subject_12wgl+"]

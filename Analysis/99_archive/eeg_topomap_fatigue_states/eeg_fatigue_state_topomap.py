@@ -17,9 +17,9 @@ import sys
 # 坏道识别、重参考、FFT 滤波和频带功率计算函数。这里显式加入父目录，
 # 避免复制一份逻辑造成后续维护不一致。
 SCRIPT_DIR = Path(__file__).resolve().parent
-Analysis_DIR = SCRIPT_DIR.parent
-ROOT = Analysis_DIR.parent
-sys.path.insert(0, str(Analysis_DIR))
+ANALYSIS_DIR = Path(r"D:\27004\Fatigue_Experiment_Data\Analysis")
+ROOT = ANALYSIS_DIR.parent
+sys.path.insert(0, str(ANALYSIS_DIR / "90_shared" / "scripts"))
 
 from eeg_runtime_env import prepare_eeg_runtime_env
 
@@ -53,7 +53,7 @@ SUMMARY_MD = OUT_DIR / "eeg_fatigue_state_topomap_summary.md"
 
 # 只画当前 EEG V1 主分析中最稳的配对被试。被试名单从配对结果表读取，
 # 而不是手写，保证和前一轮正式 paired summary 保持一致。
-PAIRED_SUBJECT_CSV = Analysis_DIR / "eeg_v1" / "features_v1" / "eeg_v1_paired_subject_deltas.csv"
+PAIRED_SUBJECT_CSV = ANALYSIS_DIR / "eeg_v1" / "features_v1" / "eeg_v1_paired_subject_deltas.csv"
 
 # 这些通道在当前 63 导体系里常见，并且 MNE standard_1020 montage 能定位。
 # 若原始文件包含额外通道或非 EEG 通道，本脚本会自动跳过没有标准坐标的通道。

@@ -3,13 +3,13 @@ root_dir = "D:\\27004\\Fatigue_Experiment_Data"
 project_dir = "D:\\27004\\Fatigue_Experiment_Data\\G_theoryOnFatigue"
 
 [source]
-v1_config = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_analysis_v1_config.toml"
+v1_config = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\90_shared\\eeg_analysis_v1_config.toml"
 session_plan = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1\\eeg_v1_session_plan.csv"
 epoch_plan = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1\\eeg_v1_epoch_plan.csv"
-inventory = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_inventory\\eeg_file_inventory.csv"
+inventory = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\00_audit\\data\\eeg_file_inventory.csv"
 frequency_epoch_features = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1\\features_v1\\eeg_v1_epoch_features.csv"
 entropy_epoch_features = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\eeg_v1\\features_v1\\eeg_v1_entropy_epoch_features.csv"
-behavior_recovery_deltas = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\behavior_trends\\behavior_recovery_deltas.csv"
+behavior_recovery_deltas = "D:\\27004\\Fatigue_Experiment_Data\\Analysis\\01_behavior\\data\\behavior_recovery_deltas.csv"
 
 [output]
 processed_dir = "D:\\27004\\Fatigue_Experiment_Data\\G_theoryOnFatigue\\data\\processed"

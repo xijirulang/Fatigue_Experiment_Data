@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 RUNTIME_ROOT = PROJECT_ROOT / ".runtime"
 MNE_FAKE_HOME_ROOT = RUNTIME_ROOT / "mne_home_root"
 MNE_DATA_ROOT = RUNTIME_ROOT / "mne_data"

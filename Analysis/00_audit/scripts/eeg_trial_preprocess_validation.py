@@ -7,10 +7,10 @@ import numpy as np
 
 
 ROOT = Path(r"D:\27004\Fatigue_Experiment_Data")
-INVENTORY_CSV = ROOT / "Analysis" / "eeg_inventory" / "eeg_file_inventory.csv"
-ALIGNMENT_CSV = ROOT / "Analysis" / "eeg_inventory" / "eeg_behavior_alignment.csv"
-MARKER_CSV = ROOT / "Analysis" / "eeg_inventory" / "eeg_marker_summary.csv"
-OUTPUT_DIR = ROOT / "Analysis" / "eeg_trial_validation"
+INVENTORY_CSV = ROOT / "Analysis" / "00_audit" / "data" / "eeg_file_inventory.csv"
+ALIGNMENT_CSV = ROOT / "Analysis" / "00_audit" / "data" / "eeg_behavior_alignment.csv"
+MARKER_CSV = ROOT / "Analysis" / "00_audit" / "data" / "eeg_marker_summary.csv"
+OUTPUT_DIR = ROOT / "Analysis" / "00_audit" / "reports"
 KEY_WINDOW_NAME = "R3_end_to_R4_start_intervention_window"
 EXCERPT_SECONDS = 120
 

@@ -36,7 +36,7 @@
 #### 行为配对样本
 
 - 当前同时完成静息与运动行为数据的被试共 `6` 名。
-- 依据文件：`D:\27004\Fatigue_Experiment_Data\Analysis\behavior_trends\behavior_trend_summary.md`
+- 依据文件：`D:\27004\Fatigue_Experiment_Data\Analysis\\01_behavior\\data\behavior_trend_summary.md`
 
 #### EEG 主分析配对样本
 
@@ -48,7 +48,7 @@
   - `Subject_12wgl+`
 - 依据文件：
   - `D:\27004\Fatigue_Experiment_Data\Analysis\eeg_v1\features_v1\eeg_v1_paired_summary.md`
-  - `D:\27004\Fatigue_Experiment_Data\Analysis\subject_audit\subject_completion_overview.csv`
+  - `D:\27004\Fatigue_Experiment_Data\Analysis\\00_audit\\reports\subject_completion_overview.csv`
 
 #### 仅能进入敏感性分析的被试
 
@@ -83,8 +83,8 @@
 
 #### 依据文件
 
-- `D:\27004\Fatigue_Experiment_Data\Analysis\subject_audit\subject_completion_overview.csv`
-- `D:\27004\Fatigue_Experiment_Data\Analysis\subject_audit\subject_completion_overview.md`
+- `D:\27004\Fatigue_Experiment_Data\Analysis\\00_audit\\reports\subject_completion_overview.csv`
+- `D:\27004\Fatigue_Experiment_Data\Analysis\\00_audit\\reports\subject_completion_overview.md`
 
 #### 对结论的影响
 
@@ -99,7 +99,7 @@
 - `D:\27004\Fatigue_Experiment_Data\Subject_01gtz\behavior\experiment_data_2026-05-19T01-58-23-370Z.jsonl`
 - `D:\27004\Fatigue_Experiment_Data\Subject_01gtz\behavior\experiment_data_2026-05-19T02-56-41-562Z.jsonl`
 - `D:\27004\Fatigue_Experiment_Data\Subject_01gtz\behavior\experiment_data_2026-05-19T03-31-43-681Z.jsonl`
-- 依据文件：`D:\27004\Fatigue_Experiment_Data\Analysis\behavior_trends\behavior_session_metrics.csv`
+- 依据文件：`D:\27004\Fatigue_Experiment_Data\Analysis\\01_behavior\\data\behavior_session_metrics.csv`
 
 #### `Subject_04fy+` 的静息 R1 存在重复 `1-back` block
 
@@ -110,8 +110,8 @@
 - 当前处理方式：
   - 保留最后一个完整 `51` 行 block
 - 依据文件：
-  - `D:\27004\Fatigue_Experiment_Data\Analysis\behavior_trends\behavior_session_metrics.csv`
-  - `D:\27004\Fatigue_Experiment_Data\Analysis\behavior_trends\behavior_trend_summary.md`
+  - `D:\27004\Fatigue_Experiment_Data\Analysis\\01_behavior\\data\behavior_session_metrics.csv`
+  - `D:\27004\Fatigue_Experiment_Data\Analysis\\01_behavior\\data\behavior_trend_summary.md`
 
 #### 对结论的影响
 
@@ -181,7 +181,7 @@
 
 #### 组层面也不是所有任务都用“均值”支持运动更优
 
-- 依据文件：`D:\27004\Fatigue_Experiment_Data\Analysis\behavior_trends\behavior_trend_summary.md`
+- 依据文件：`D:\27004\Fatigue_Experiment_Data\Analysis\\01_behavior\\data\behavior_trend_summary.md`
 - 配对差值均值：
   - `PVT mean diff = -12.25 ms`，支持运动更优
   - `1-back mean diff = 16.92 ms`，不支持运动更优
@@ -198,7 +198,7 @@
 
 ### 2. 静息组恢复量的“均值”和“中位数”方向不一致，提示存在明显离群影响
 
-依据文件：`D:\27004\Fatigue_Experiment_Data\Analysis\behavior_trends\behavior_trend_summary.md`
+依据文件：`D:\27004\Fatigue_Experiment_Data\Analysis\\01_behavior\\data\behavior_trend_summary.md`
 
 #### 静息组 `R4 - R3`
 
@@ -274,4 +274,5 @@
 - “当前小样本结果提示运动干预可能较静息干预带来更有利的恢复趋势”
 - “这一趋势在 PVT、顶枕区 `beta`、顶枕区 `theta_over_beta` 以及顶枕区样本熵指标上更为一致”
 - “但 1-back、Stroop 和部分 ROI 指标仍存在个体差异，需在扩大样本后进一步验证”
+
 

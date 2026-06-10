@@ -13,11 +13,11 @@ from matplotlib.lines import Line2D
 
 ROOT = Path(r"D:\27004\Fatigue_Experiment_Data")
 Analysis_DIR = ROOT / "Analysis"
-BEHAVIOR_CSV = Analysis_DIR / "behavior_trends" / "behavior_recovery_deltas.csv"
+BEHAVIOR_CSV = Analysis_DIR / "01_behavior" / "data" / "behavior_recovery_deltas.csv"
 FEATURES_DIR = Analysis_DIR / "eeg_v1" / "features_v1"
 FREQ_SESSION_CSV = FEATURES_DIR / "eeg_v1_session_features.csv"
 ENTROPY_SESSION_CSV = FEATURES_DIR / "eeg_v1_entropy_session_features.csv"
-OUT_DIR = Analysis_DIR / "eeg_behavior_combined_figures"
+OUT_DIR = Analysis_DIR / "99_archive" / "eeg_behavior_combined"
 
 PAIRED_SUBJECTS = [
     "Subject_03ysn+",

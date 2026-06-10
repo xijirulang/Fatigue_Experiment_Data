@@ -6,9 +6,9 @@ from pathlib import Path
 
 
 ROOT = Path(r"D:\27004\Fatigue_Experiment_Data")
-OUTPUT_DIR = ROOT / "Analysis" / "subject_audit"
+OUTPUT_DIR = ROOT / "Analysis" / "00_audit" / "reports"
 EEG_V1_SESSION_PLAN = ROOT / "Analysis" / "eeg_v1" / "eeg_v1_session_plan.csv"
-EEG_INVENTORY = ROOT / "Analysis" / "eeg_inventory" / "eeg_file_inventory.csv"
+EEG_INVENTORY = ROOT / "Analysis" / "00_audit" / "data" / "eeg_file_inventory.csv"
 
 
 def iter_official_subject_dirs():

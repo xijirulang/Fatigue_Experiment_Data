@@ -14,7 +14,7 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 ROOT_DIR = PROJECT_DIR.parent
 PROCESSED_DIR = PROJECT_DIR / "data" / "processed"
 PROJECT_FIG_DIR = PROJECT_DIR / "figures"
-Analysis_FIG_DIR = ROOT_DIR / "Analysis" / "graph_theory_figures"
+Analysis_FIG_DIR = ROOT_DIR / "Analysis" / "03_graph_paper" / "figures"
 
 
 PALETTE = {

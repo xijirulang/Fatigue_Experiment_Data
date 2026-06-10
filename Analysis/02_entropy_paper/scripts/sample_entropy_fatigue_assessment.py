@@ -28,9 +28,9 @@ ENTROPY_PAIRED_CSV = (
     / "features_v1"
     / "eeg_v1_entropy_paired_subject_deltas.csv"
 )
-BEHAVIOR_STAGE_CSV = ANALYSIS_DIR / "behavior_trends" / "behavior_session_metrics.csv"
+BEHAVIOR_STAGE_CSV = ANALYSIS_DIR / "01_behavior" / "data" / "behavior_session_metrics.csv"
 STAGE_MANIFEST_CSV = (
-    ANALYSIS_DIR / "paper_directions_2026-05-31" / "stage_label_manifest.csv"
+    ANALYSIS_DIR / "99_archive" / "paper_directions_2026-05-31" / "stage_label_manifest.csv"
 )
 
 

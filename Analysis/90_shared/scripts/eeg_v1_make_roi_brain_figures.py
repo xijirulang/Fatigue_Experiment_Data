@@ -19,7 +19,7 @@ ROOT = Path(r"D:\27004\Fatigue_Experiment_Data")
 Analysis_DIR = ROOT / "Analysis"
 FIGURES_DIR = Analysis_DIR / "eeg_v1" / "figures_v1"
 FEATURES_DIR = Analysis_DIR / "eeg_v1" / "features_v1"
-CONFIG_PATH = Analysis_DIR / "eeg_analysis_v1_config.toml"
+CONFIG_PATH = Analysis_DIR / "90_shared" / "eeg_analysis_v1_config.toml"
 
 PAIR_GROUP_CSV = FEATURES_DIR / "eeg_v1_paired_group_summary.csv"
 ENTROPY_GROUP_CSV = FEATURES_DIR / "eeg_v1_entropy_paired_group_summary.csv"

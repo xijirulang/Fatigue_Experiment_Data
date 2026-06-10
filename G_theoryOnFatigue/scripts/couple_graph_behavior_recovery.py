@@ -13,7 +13,7 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 ROOT_DIR = PROJECT_DIR.parent
 PROCESSED_DIR = PROJECT_DIR / "data" / "processed"
 GRAPH_DELTAS = PROCESSED_DIR / "debiased_wpli_subject_common_graph_paired_subject_deltas.csv"
-BEHAVIOR_DELTAS = ROOT_DIR / "Analysis" / "behavior_trends" / "behavior_recovery_deltas.csv"
+BEHAVIOR_DELTAS = ROOT_DIR / "Analysis" / "01_behavior" / "data" / "behavior_recovery_deltas.csv"
 
 
 RT_METRICS = [

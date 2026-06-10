@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 
-CONFIG_PATH = Path(r"D:\27004\Fatigue_Experiment_Data\Analysis\eeg_analysis_v1_config.toml")
+CONFIG_PATH = Path(r"D:\27004\Fatigue_Experiment_Data\Analysis\90_shared\eeg_analysis_v1_config.toml")
 
 
 def read_csv_rows(path: Path):
