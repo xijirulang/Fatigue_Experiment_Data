@@ -1,0 +1,3 @@
+﻿本文件夹存放样本熵方向早期旧草稿。
+
+这些草稿主要围绕运动恢复窗口、少量代表性被试和枕顶区探索结果展开，已不作为当前第一篇小论文的正式主线。当前投稿草稿以 Analysis/02_entropy_paper/05_manuscript/drafts/sample_entropy_atc_fatigue_full_draft.md 为准。

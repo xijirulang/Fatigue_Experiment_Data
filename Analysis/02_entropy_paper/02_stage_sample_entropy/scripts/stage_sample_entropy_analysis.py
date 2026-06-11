@@ -19,6 +19,11 @@ import antropy as ant
 import numpy as np
 import pandas as pd
 
+try:
+    from scipy import stats
+except ImportError:  # pragma: no cover - scipy is optional for plan-only use.
+    stats = None
+
 
 UNIT_DIR = Path(__file__).resolve().parents[1]
 PAPER_DIR = UNIT_DIR.parent
@@ -439,6 +444,339 @@ def summarize_group_stage(session_df: pd.DataFrame) -> pd.DataFrame:
     )
 
 
+def confidence_interval_mean(values: pd.Series) -> tuple[float, float]:
+    clean = pd.Series(values, dtype="float64").dropna()
+    n = len(clean)
+    if n < 2:
+        return math.nan, math.nan
+    mean = float(clean.mean())
+    se = float(clean.std(ddof=1) / math.sqrt(n))
+    if stats is not None:
+        critical = float(stats.t.ppf(0.975, n - 1))
+    else:
+        critical = 1.96
+    return mean - critical * se, mean + critical * se
+
+
+def paired_effect_dz(values: pd.Series) -> float:
+    clean = pd.Series(values, dtype="float64").dropna()
+    if len(clean) < 2:
+        return math.nan
+    sd = float(clean.std(ddof=1))
+    if sd <= 0 or not np.isfinite(sd):
+        return math.nan
+    return float(clean.mean() / sd)
+
+
+def independent_effect_d(group_a: pd.Series, group_b: pd.Series) -> float:
+    a = pd.Series(group_a, dtype="float64").dropna()
+    b = pd.Series(group_b, dtype="float64").dropna()
+    if len(a) < 2 or len(b) < 2:
+        return math.nan
+    pooled_var = ((len(a) - 1) * a.var(ddof=1) + (len(b) - 1) * b.var(ddof=1)) / (len(a) + len(b) - 2)
+    if pooled_var <= 0 or not np.isfinite(pooled_var):
+        return math.nan
+    return float((a.mean() - b.mean()) / math.sqrt(pooled_var))
+
+
+def safe_ttest_1samp(values: pd.Series) -> tuple[float, float]:
+    clean = pd.Series(values, dtype="float64").dropna()
+    if stats is None or len(clean) < 2:
+        return math.nan, math.nan
+    result = stats.ttest_1samp(clean, popmean=0.0, nan_policy="omit")
+    return float(result.statistic), float(result.pvalue)
+
+
+def safe_wilcoxon(values: pd.Series) -> tuple[float, float]:
+    clean = pd.Series(values, dtype="float64").dropna()
+    clean = clean[clean != 0]
+    if stats is None or len(clean) < 2:
+        return math.nan, math.nan
+    try:
+        result = stats.wilcoxon(clean)
+    except ValueError:
+        return math.nan, math.nan
+    return float(result.statistic), float(result.pvalue)
+
+
+def safe_binomial_sign_test(values: pd.Series) -> float:
+    clean = pd.Series(values, dtype="float64").dropna()
+    positive_n = int((clean > 0).sum())
+    negative_n = int((clean < 0).sum())
+    total = positive_n + negative_n
+    if stats is None or total == 0:
+        return math.nan
+    return float(stats.binomtest(positive_n, total, p=0.5, alternative="two-sided").pvalue)
+
+
+def safe_welch_t(group_a: pd.Series, group_b: pd.Series) -> tuple[float, float]:
+    a = pd.Series(group_a, dtype="float64").dropna()
+    b = pd.Series(group_b, dtype="float64").dropna()
+    if stats is None or len(a) < 2 or len(b) < 2:
+        return math.nan, math.nan
+    result = stats.ttest_ind(a, b, equal_var=False, nan_policy="omit")
+    return float(result.statistic), float(result.pvalue)
+
+
+def safe_mannwhitney(group_a: pd.Series, group_b: pd.Series) -> tuple[float, float]:
+    a = pd.Series(group_a, dtype="float64").dropna()
+    b = pd.Series(group_b, dtype="float64").dropna()
+    if stats is None or len(a) < 1 or len(b) < 1:
+        return math.nan, math.nan
+    try:
+        result = stats.mannwhitneyu(a, b, alternative="two-sided")
+    except ValueError:
+        return math.nan, math.nan
+    return float(result.statistic), float(result.pvalue)
+
+
+def safe_corr(x: pd.Series, y: pd.Series, method: str) -> tuple[float, float, int]:
+    frame = pd.DataFrame({"x": x, "y": y}).dropna()
+    if stats is None or len(frame) < 3:
+        return math.nan, math.nan, int(len(frame))
+    if method == "spearman":
+        result = stats.spearmanr(frame["x"], frame["y"])
+    else:
+        result = stats.pearsonr(frame["x"], frame["y"])
+    return float(result.statistic), float(result.pvalue), int(len(frame))
+
+
+def summarize_stage_change_stats(trend_df: pd.DataFrame) -> pd.DataFrame:
+    if trend_df.empty:
+        return pd.DataFrame()
+    rows = []
+    for (analysis_scope, condition_label, roi_name), group in trend_df.groupby(
+        ["analysis_scope", "condition", "roi_name"]
+    ):
+        for metric in ["r2_minus_r1", "r3_minus_r1", "fatigue_slope_r1_to_r3"]:
+            values = pd.to_numeric(group[metric], errors="coerce").dropna()
+            ci_low, ci_high = confidence_interval_mean(values)
+            t_stat, t_p = safe_ttest_1samp(values)
+            w_stat, w_p = safe_wilcoxon(values)
+            rows.append(
+                {
+                    "analysis_scope": analysis_scope,
+                    "comparison_scope": "condition_specific",
+                    "condition": condition_label,
+                    "roi_name": roi_name,
+                    "metric": metric,
+                    "n": int(len(values)),
+                    "mean": float(values.mean()) if len(values) else math.nan,
+                    "sd": float(values.std(ddof=1)) if len(values) > 1 else math.nan,
+                    "median": float(values.median()) if len(values) else math.nan,
+                    "ci95_low": ci_low,
+                    "ci95_high": ci_high,
+                    "increase_n": int((values > 0).sum()),
+                    "decrease_n": int((values < 0).sum()),
+                    "zero_n": int((values == 0).sum()),
+                    "cohens_dz": paired_effect_dz(values),
+                    "one_sample_t": t_stat,
+                    "one_sample_t_p": t_p,
+                    "wilcoxon_w": w_stat,
+                    "wilcoxon_p": w_p,
+                    "sign_test_p": safe_binomial_sign_test(values),
+                }
+            )
+
+    for (analysis_scope, roi_name), group in trend_df.groupby(["analysis_scope", "roi_name"]):
+        for metric in ["r2_minus_r1", "r3_minus_r1", "fatigue_slope_r1_to_r3"]:
+            values = pd.to_numeric(group[metric], errors="coerce").dropna()
+            ci_low, ci_high = confidence_interval_mean(values)
+            t_stat, t_p = safe_ttest_1samp(values)
+            w_stat, w_p = safe_wilcoxon(values)
+            rows.append(
+                {
+                    "analysis_scope": analysis_scope,
+                    "comparison_scope": "pooled_condition",
+                    "condition": "all",
+                    "roi_name": roi_name,
+                    "metric": metric,
+                    "n": int(len(values)),
+                    "mean": float(values.mean()) if len(values) else math.nan,
+                    "sd": float(values.std(ddof=1)) if len(values) > 1 else math.nan,
+                    "median": float(values.median()) if len(values) else math.nan,
+                    "ci95_low": ci_low,
+                    "ci95_high": ci_high,
+                    "increase_n": int((values > 0).sum()),
+                    "decrease_n": int((values < 0).sum()),
+                    "zero_n": int((values == 0).sum()),
+                    "cohens_dz": paired_effect_dz(values),
+                    "one_sample_t": t_stat,
+                    "one_sample_t_p": t_p,
+                    "wilcoxon_w": w_stat,
+                    "wilcoxon_p": w_p,
+                    "sign_test_p": safe_binomial_sign_test(values),
+                }
+            )
+    return pd.DataFrame(rows).sort_values(["roi_name", "comparison_scope", "condition", "metric"])
+
+
+def summarize_condition_exploratory_stats(trend_df: pd.DataFrame) -> pd.DataFrame:
+    if trend_df.empty:
+        return pd.DataFrame()
+    rows = []
+    for (analysis_scope, roi_name), group in trend_df.groupby(["analysis_scope", "roi_name"]):
+        for metric in ["r3_minus_r1", "fatigue_slope_r1_to_r3"]:
+            exercise = pd.to_numeric(group[group["condition"] == "exercise"][metric], errors="coerce")
+            rest = pd.to_numeric(group[group["condition"] == "rest"][metric], errors="coerce")
+            t_stat, t_p = safe_welch_t(exercise, rest)
+            u_stat, u_p = safe_mannwhitney(exercise, rest)
+            rows.append(
+                {
+                    "analysis_scope": analysis_scope,
+                    "comparison_type": "unpaired_condition_exploratory",
+                    "roi_name": roi_name,
+                    "metric": metric,
+                    "exercise_n": int(exercise.dropna().shape[0]),
+                    "rest_n": int(rest.dropna().shape[0]),
+                    "exercise_mean": float(exercise.mean()) if exercise.dropna().shape[0] else math.nan,
+                    "rest_mean": float(rest.mean()) if rest.dropna().shape[0] else math.nan,
+                    "exercise_minus_rest_mean": (
+                        float(exercise.mean() - rest.mean())
+                        if exercise.dropna().shape[0] and rest.dropna().shape[0]
+                        else math.nan
+                    ),
+                    "effect_size_exercise_minus_rest": independent_effect_d(exercise, rest),
+                    "primary_test": "Welch_t",
+                    "primary_stat": t_stat,
+                    "primary_p": t_p,
+                    "robustness_test": "Mann_Whitney_U",
+                    "robustness_stat": u_stat,
+                    "robustness_p": u_p,
+                }
+            )
+
+            wide = group.pivot_table(index="subject", columns="condition", values=metric, aggfunc="mean")
+            if {"exercise", "rest"}.issubset(wide.columns):
+                paired_diff = pd.to_numeric(wide["exercise"] - wide["rest"], errors="coerce").dropna()
+            else:
+                paired_diff = pd.Series(dtype="float64")
+            t_pair, t_pair_p = safe_ttest_1samp(paired_diff)
+            w_pair, w_pair_p = safe_wilcoxon(paired_diff)
+            rows.append(
+                {
+                    "analysis_scope": analysis_scope,
+                    "comparison_type": "paired_condition_exploratory",
+                    "roi_name": roi_name,
+                    "metric": metric,
+                    "exercise_n": int(len(paired_diff)),
+                    "rest_n": int(len(paired_diff)),
+                    "exercise_mean": math.nan,
+                    "rest_mean": math.nan,
+                    "exercise_minus_rest_mean": float(paired_diff.mean()) if len(paired_diff) else math.nan,
+                    "effect_size_exercise_minus_rest": paired_effect_dz(paired_diff),
+                    "primary_test": "paired_t_on_difference",
+                    "primary_stat": t_pair,
+                    "primary_p": t_pair_p,
+                    "robustness_test": "Wilcoxon_signed_rank",
+                    "robustness_stat": w_pair,
+                    "robustness_p": w_pair_p,
+                }
+            )
+    return pd.DataFrame(rows).sort_values(["roi_name", "comparison_type", "metric"])
+
+
+def summarize_behavior_entropy_association(trend_df: pd.DataFrame) -> pd.DataFrame:
+    if trend_df.empty:
+        return pd.DataFrame()
+    behavior_metrics = [
+        "sp_r3_minus_r1",
+        "pvt_median_rt_r3_minus_r1_ms",
+        "nback_median_rt_r3_minus_r1_ms",
+        "stroop_median_rt_r3_minus_r1_ms",
+    ]
+    entropy_metrics = ["r3_minus_r1", "fatigue_slope_r1_to_r3"]
+    rows = []
+    for (analysis_scope, roi_name), group in trend_df.groupby(["analysis_scope", "roi_name"]):
+        for entropy_metric in entropy_metrics:
+            for behavior_metric in behavior_metrics:
+                if behavior_metric not in group.columns:
+                    continue
+                pearson_r, pearson_p, n = safe_corr(group[entropy_metric], group[behavior_metric], method="pearson")
+                spearman_r, spearman_p, _ = safe_corr(group[entropy_metric], group[behavior_metric], method="spearman")
+                rows.append(
+                    {
+                        "analysis_scope": analysis_scope,
+                        "roi_name": roi_name,
+                        "entropy_metric": entropy_metric,
+                        "behavior_metric": behavior_metric,
+                        "n": n,
+                        "pearson_r": pearson_r,
+                        "pearson_p": pearson_p,
+                        "spearman_r": spearman_r,
+                        "spearman_p": spearman_p,
+                    }
+                )
+    return pd.DataFrame(rows).sort_values(["roi_name", "entropy_metric", "behavior_metric"])
+
+
+def build_statistical_report_markdown(
+    stage_stats: pd.DataFrame,
+    condition_stats: pd.DataFrame,
+    association_stats: pd.DataFrame,
+    args: argparse.Namespace,
+) -> str:
+    if stage_stats.empty:
+        main_lines = ["- 暂无可报告的阶段变化统计。"]
+    else:
+        main = stage_stats[
+            (stage_stats["comparison_scope"] == "pooled_condition")
+            & (stage_stats["metric"] == "r3_minus_r1")
+        ].copy()
+        main_lines = []
+        for _, row in main.iterrows():
+            main_lines.append(
+                f"- {row['roi_name']}：n={int(row['n'])}，R3-R1 均值={row['mean']:.4f}，"
+                f"95% CI [{row['ci95_low']:.4f}, {row['ci95_high']:.4f}]，"
+                f"上升 {int(row['increase_n'])}/{int(row['n'])}，"
+                f"Wilcoxon p={row['wilcoxon_p']:.4f}，符号检验 p={row['sign_test_p']:.4f}"
+            )
+
+    condition_note = "未生成条件比较统计。"
+    if not condition_stats.empty:
+        paired = condition_stats[condition_stats["comparison_type"] == "paired_condition_exploratory"]
+        unpaired = condition_stats[condition_stats["comparison_type"] == "unpaired_condition_exploratory"]
+        condition_note = (
+            f"已生成非配对探索比较 {len(unpaired)} 行、配对子样本探索比较 {len(paired)} 行。"
+            "该部分只用于判断运动/静息是否可能调节样本熵变化，不作为本文主证据。"
+        )
+
+    association_note = "未生成行为-熵关联统计。"
+    if not association_stats.empty:
+        association_note = (
+            f"已生成行为变化与样本熵变化的相关分析 {len(association_stats)} 行。"
+            "小样本下优先报告相关方向和置信边界，不把单个 p 值作为强结论。"
+        )
+
+    scipy_note = "可用" if stats is not None else "不可用；已跳过 p 值检验，仅保留描述统计和效应量。"
+
+    return f"""# 阶段样本熵统计分析摘要
+
+## 处理范围
+
+- scope：`{args.scope}`
+- stages：`{', '.join(args.stages)}`
+- include_r4：`{args.include_r4}`
+- scipy 状态：{scipy_note}
+
+## 主分析：R1 到 R3 阶段变化
+
+{chr(10).join(main_lines)}
+
+## 条件比较定位
+
+{condition_note}
+
+## 行为-脑电关联
+
+{association_note}
+
+## 写作口径
+
+主结论优先围绕 R1 到 R3 样本熵变化方向、效应量和方向一致性展开。运动/静息条件比较、行为-熵相关和 R4 恢复窗口均作为探索或扩展结果处理，除非正式结果在样本量、效应量、置信区间和敏感性分析上同时支持更强表述。
+"""
+
+
 def build_plan_markdown(epoch_plan: list[dict], scope_labels: list[str], args: argparse.Namespace) -> str:
     plan_df = pd.DataFrame(epoch_plan)
     if plan_df.empty:
@@ -585,6 +923,9 @@ def main() -> None:
     session_df = pd.DataFrame(session_features)
     trend_df = summarize_stage_trends(session_df, behavior_df)
     group_stage = summarize_group_stage(session_df)
+    stage_stats = summarize_stage_change_stats(trend_df)
+    condition_stats = summarize_condition_exploratory_stats(trend_df)
+    association_stats = summarize_behavior_entropy_association(trend_df)
 
     pd.DataFrame(epoch_features).to_csv(
         DATA_DIR / f"{args.output_prefix}_epoch_features.csv",
@@ -606,8 +947,27 @@ def main() -> None:
         index=False,
         encoding="utf-8-sig",
     )
+    stage_stats.to_csv(
+        DATA_DIR / f"{args.output_prefix}_stat_stage_change.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
+    condition_stats.to_csv(
+        DATA_DIR / f"{args.output_prefix}_stat_condition_exploratory.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
+    association_stats.to_csv(
+        DATA_DIR / f"{args.output_prefix}_stat_behavior_entropy_association.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
     (NOTES_DIR / f"{args.output_prefix}_result_summary.md").write_text(
         build_result_markdown(group_stage, trend_df, args),
+        encoding="utf-8",
+    )
+    (NOTES_DIR / f"{args.output_prefix}_statistical_report.md").write_text(
+        build_statistical_report_markdown(stage_stats, condition_stats, association_stats, args),
         encoding="utf-8",
     )
 
@@ -619,4 +979,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

@@ -46,8 +46,8 @@ def to_int(value):
 
 
 def load_config(config_path: Path):
-    with config_path.open("rb") as handle:
-        return tomllib.load(handle)
+    text = config_path.read_text(encoding="utf-8-sig")
+    return tomllib.loads(text)
 
 
 def parse_vhdr(vhdr_path: Path):

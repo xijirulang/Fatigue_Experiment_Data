@@ -1,0 +1,54 @@
+本文件记录当前样本熵小论文建议使用的图表，便于后续整理投稿稿。
+
+一、建议表格
+
+表 1：正式 EEG 样本行为疲劳验证结果。
+数据来源：Analysis/02_entropy_paper/02_stage_sample_entropy/tables/table1b_formal_sample_behavior_validation.csv
+用途：说明 S-P 疲劳评分和 PVT 中位反应时支持疲劳诱导成立，同时说明 1-back 与 Stroop 不作为主行为证据。
+
+表 2：EEG epoch 质量控制结果。
+数据来源：Analysis/02_entropy_paper/02_stage_sample_entropy/tables/table2_epoch_quality_control.csv
+用途：解释计划 180 个 epoch、最终完整趋势样本 n=16 的原因，避免审稿人误解为随意删样本。
+
+表 3：R1、R2、R3 阶段 ROI 样本熵描述统计。
+数据来源：Analysis/02_entropy_paper/02_stage_sample_entropy/tables/table3_stage_entropy_descriptives.csv
+用途：支撑阶段轨迹描述。
+
+表 4：R3-R1 样本熵变化统计。
+数据来源：Analysis/02_entropy_paper/02_stage_sample_entropy/tables/table4_r1_r3_entropy_change.csv
+用途：作为核心结果表，突出 midline 和 central。
+
+表 5：条件比较探索性结果。
+数据来源：Analysis/02_entropy_paper/02_stage_sample_entropy/tables/table5_condition_exploratory.csv
+用途：说明运动与静息差异不构成主结论。
+
+表 6：行为-样本熵关联结果。
+数据来源：Analysis/02_entropy_paper/02_stage_sample_entropy/tables/table6_behavior_entropy_association.csv
+用途：说明样本熵不宜被解释为与行为疲劳一一对应的线性量尺。
+
+二、建议图件
+
+图 1：实验流程与 R1-R3 阶段划分示意图。
+当前状态：尚未绘制。
+用途：帮助读者理解为什么本文关注疲劳诱导而非 R4 干预恢复。
+
+图 2：EEG 数据处理流程图。
+当前状态：尚未绘制。
+用途：展示行为时间戳对齐、epoch 提取、伪迹剔除、ROI 平均和样本熵统计流程。
+
+图 3：R1-R3 阶段样本熵轨迹图。
+现有文件：Analysis/02_entropy_paper/02_stage_sample_entropy/figures/results/figure3_stage_entropy_trajectory.png
+用途：展示 midline 和 central 样本熵随阶段上升。
+
+图 4：R3-R1 样本熵变化分布图。
+现有文件：Analysis/02_entropy_paper/02_stage_sample_entropy/figures/results/figure4_r3_minus_r1_distribution.png
+用途：展示各 ROI 变化量分布和方向一致性。
+
+图 5：行为变化与样本熵变化散点图。
+现有文件：Analysis/02_entropy_paper/02_stage_sample_entropy/figures/results/figure5_behavior_entropy_scatter.png
+用途：说明行为变化与样本熵变化不存在稳定线性对应。
+
+三、图表使用原则
+
+正文应优先使用表 1、表 2、表 4、图 3 和图 4。表 5、表 6 和图 5 可根据篇幅放入补充材料或在正文中简要呈现。图 1 和图 2 对中文期刊或会议稿很有帮助，建议下一轮优先绘制。
+

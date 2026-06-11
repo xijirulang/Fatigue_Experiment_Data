@@ -36,12 +36,20 @@
 
 ## 后续优先级
 
-1. 扩展 `02_stage_sample_entropy/` 的阶段样本熵分析，从 3 名 pilot 被试推进到更多被试。
-2. 生成 R1/R2/R3 阶段样本熵主结果表和主图。
-3. 在 `03_driving_vs_atc_literature/` 中核验疲劳驾驶样本熵下降文献与空管/高负荷监控文献。
-4. 基于 `00_project_control/outline.md` 重写正式小论文草稿。
+1. 用户批准后，按 `02_stage_sample_entropy/notes/pre-extraction-checklist.md` 读取计划范围内的 BrainVision EEG epoch。
+2. 审查正式提取后的 clean epoch、剔除原因、R1-R3 样本熵变化和行为疲劳证据。
+3. 生成 R1/R2/R3 阶段样本熵主结果表和主图。
+4. 在 `03_driving_vs_atc_literature/` 中核验疲劳驾驶样本熵下降文献与空管/高负荷监控文献。
+5. 基于正式结果重写小论文结果、讨论和摘要。
+
+## 当前实验推进状态
+
+阶段样本熵正式扩展已完成计划模式：当前可纳入 20 条 R1/R2/R3 完整 subject-condition，计划 EEG epoch 共 180 个。该计划尚未读取原始 EEG。正式提取前必须由用户明确批准读取计划表限定范围内的 BrainVision EEG epoch。
+
+同一批正式 EEG 纳入样本的行为验证已经完成：S-P 疲劳评分 R3-R1 均值为 2.250，PVT 中位反应时 R3-R1 均值为 16.250 ms，支持疲劳诱导成立。1-back 反应时缩短、Stroop 方向不稳定，后续不作为疲劳诱导主证据。
+
+正式 EEG 提取也已完成。计划纳入 20 条 subject-condition、180 个 epoch；伪迹剔除后，完整 R1-R3 样本熵趋势有效 n=16。主结果显示 midline 和 central ROI 样本熵从 R1 到 R3 稳定上升，parieto_occipital 结果较弱，不再作为主 ROI 结论。
 
 ## 原始数据访问约束
 
 未经用户明确批准，不批量读取原始 `.eeg`、`.xls`、`.xlsx` 文件。阶段样本熵脚本如需读取少量 BrainVision EEG，必须记录读取范围，并优先使用已有审计表、汇总表和轻量 CSV。
-
