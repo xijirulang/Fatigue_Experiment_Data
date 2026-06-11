@@ -1,67 +1,75 @@
 ﻿subject,condition,stage_code,behavior_stage,stage_order,window_name,window_duration_s,coverage_ratio,coverage_status,overlap_segment_count,overlap_segment_files,candidate_epoch_count,eligible_for_stage_entropy,exclusion_reason
-Subject_01gtz,rest,R1,baseline,1,R1_baseline_behavior,332.588,1.0,good,1,Untitled.vhdr,11,True,eligible
-Subject_01gtz,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,337.088,1.0,good,1,Untitled.vhdr,11,True,eligible
-Subject_01gtz,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,347.851,1.0,good,1,Untitled2.vhdr,11,True,eligible
-Subject_01gtz,rest,R4,post_intervention,4,R4_post_intervention_behavior,336.891,0.8140733946588066,partial,2,s.vhdr; Untitled2.vhdr,9,True,eligible
-Subject_02zbh,rest,R1,baseline,1,R1_baseline_behavior,151.179,0.9067066193055912,partial,1,1.vhdr,4,True,eligible
-Subject_02zbh,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,358.728,1.0,good,1,1.vhdr,11,True,eligible
-Subject_02zbh,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,334.102,1.0,good,1,1.vhdr,11,True,eligible
-Subject_02zbh,rest,R4,post_intervention,4,R4_post_intervention_behavior,337.296,0.0,missing,0,,0,False,coverage_below_threshold
+Subject_01gtz-,rest,R1,baseline,1,R1_baseline_behavior,332.588,2.0,good,2,physio_merged.vhdr; Untitled.vhdr,22,True,eligible
+Subject_01gtz-,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,337.088,2.0,good,2,physio_merged.vhdr; Untitled.vhdr,22,True,eligible
+Subject_01gtz-,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,347.851,2.0,good,2,physio_merged.vhdr; Untitled2.vhdr,22,True,eligible
+Subject_01gtz-,rest,R4,post_intervention,4,R4_post_intervention_behavior,336.891,1.8140733946588063,good,3,physio_merged.vhdr; s.vhdr; Untitled2.vhdr,20,True,eligible
+Subject_02zbh+,exercise,R1,baseline,1,R1_baseline_behavior,318.744,1.0,good,1,s.vhdr,10,True,eligible
+Subject_02zbh+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,311.664,1.0,good,1,s.vhdr,10,True,eligible
+Subject_02zbh+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,335.774,1.0,good,1,s.vhdr,11,True,eligible
+Subject_02zbh+,exercise,R4,post_intervention,4,R4_post_intervention_behavior,338.568,1.0,good,1,s.vhdr,11,True,eligible
+Subject_02zbh+,rest,R1,baseline,1,R1_baseline_behavior,151.179,0.9067066193055912,partial,1,1.vhdr,4,True,eligible
+Subject_02zbh+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,358.728,1.0,good,1,1.vhdr,11,True,eligible
+Subject_02zbh+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,334.102,1.0,good,1,1.vhdr,11,True,eligible
+Subject_02zbh+,rest,R4,post_intervention,4,R4_post_intervention_behavior,337.296,0.0,missing,0,,0,False,coverage_below_threshold
 Subject_03ysn+,exercise,R1,baseline,1,R1_baseline_behavior,313.051,1.0,good,1,s.vhdr,10,True,eligible
 Subject_03ysn+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,305.422,1.0,good,1,s.vhdr,10,True,eligible
 Subject_03ysn+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,335.984,1.0,good,1,s.vhdr,11,True,eligible
 Subject_03ysn+,exercise,R4,post_intervention,4,R4_post_intervention_behavior,317.382,0.6024097144765613,partial,1,s.vhdr,6,False,coverage_below_threshold
 Subject_03ysn+,rest,R1,baseline,1,R1_baseline_behavior,362.222,0.0,missing,0,,0,False,coverage_below_threshold
-Subject_03ysn+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,333.27,1.0,good,1,1.vhdr,11,True,eligible
-Subject_03ysn+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,349.336,1.0,good,1,2.vhdr,11,True,eligible
+Subject_03ysn+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,333.27,2.0,good,2,1.vhdr; physio_merged.vhdr,22,True,eligible
+Subject_03ysn+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,349.336,2.0,good,2,2.vhdr; physio_merged.vhdr,22,True,eligible
 Subject_03ysn+,rest,R4,post_intervention,4,R4_post_intervention_behavior,320.097,0.0,missing,0,,0,False,coverage_below_threshold
-Subject_04fy+,exercise,R1,baseline,1,R1_baseline_behavior,317.94,1.0,good,1,s1.vhdr,10,True,eligible
-Subject_04fy+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,318.113,1.0,good,1,s1.vhdr,10,True,eligible
-Subject_04fy+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,311.169,1.0,good,1,s1.vhdr,10,True,eligible
+Subject_04fy+,exercise,R1,baseline,1,R1_baseline_behavior,317.94,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,20,True,eligible
+Subject_04fy+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,318.113,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,20,True,eligible
+Subject_04fy+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,311.169,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,20,True,eligible
 Subject_04fy+,exercise,R4,post_intervention,4,R4_post_intervention_behavior,313.399,0.0,missing,0,,0,False,coverage_below_threshold
 Subject_04fy+,rest,R1,baseline,1,R1_baseline_behavior,437.466,1.0,good,1,1.vhdr,14,True,eligible
 Subject_04fy+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,315.617,1.0,good,1,1.vhdr,10,True,eligible
 Subject_04fy+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,325.581,1.0,good,1,1.vhdr,10,True,eligible
 Subject_04fy+,rest,R4,post_intervention,4,R4_post_intervention_behavior,318.159,0.4340974167004548,limited,1,1.vhdr,4,False,coverage_below_threshold
-Subject_05hjz,rest,R1,baseline,1,R1_baseline_behavior,323.579,0.9492828644627742,partial,1,1.vhdr,10,True,eligible
-Subject_05hjz,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,323.528,1.0,good,1,1.vhdr,10,True,eligible
-Subject_05hjz,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,303.621,1.0,good,1,1.vhdr,10,True,eligible
-Subject_05hjz,rest,R4,post_intervention,4,R4_post_intervention_behavior,318.925,0.5986517206239712,partial,1,1.vhdr,6,False,coverage_below_threshold
-Subject_06kzk,rest,R1,baseline,1,R1_baseline_behavior,356.489,1.0,good,1,1.vhdr,11,True,eligible
-Subject_06kzk,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,348.577,1.0,good,1,1.vhdr,11,True,eligible
-Subject_06kzk,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,345.058,1.0,good,1,1.vhdr,11,True,eligible
-Subject_06kzk,rest,R4,post_intervention,4,R4_post_intervention_behavior,429.383,1.0,good,1,1.vhdr,14,True,eligible
-Subject_07qkz+,exercise,R1,baseline,1,R1_baseline_behavior,341.473,1.0,good,1,s.vhdr,11,True,eligible
-Subject_07qkz+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,317.489,1.0,good,1,s.vhdr,10,True,eligible
-Subject_07qkz+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,334.267,1.0,good,1,s.vhdr,11,True,eligible
+Subject_05hjz-,rest,R1,baseline,1,R1_baseline_behavior,323.579,0.9492828644627742,partial,1,1.vhdr,10,True,eligible
+Subject_05hjz-,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,323.528,1.0,good,1,1.vhdr,10,True,eligible
+Subject_05hjz-,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,303.621,1.0,good,1,1.vhdr,10,True,eligible
+Subject_05hjz-,rest,R4,post_intervention,4,R4_post_intervention_behavior,318.925,0.5986517206239712,partial,1,1.vhdr,6,False,coverage_below_threshold
+Subject_06kzk-,rest,R1,baseline,1,R1_baseline_behavior,356.489,1.0,good,1,1.vhdr,11,True,eligible
+Subject_06kzk-,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,348.577,1.0,good,1,1.vhdr,11,True,eligible
+Subject_06kzk-,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,345.058,1.0,good,1,1.vhdr,11,True,eligible
+Subject_06kzk-,rest,R4,post_intervention,4,R4_post_intervention_behavior,429.383,1.0,good,1,1.vhdr,14,True,eligible
+Subject_07qkz+,exercise,R1,baseline,1,R1_baseline_behavior,341.473,2.0,good,2,physio_s_merged.vhdr; s.vhdr,22,True,eligible
+Subject_07qkz+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,317.489,2.0,good,2,physio_s_merged.vhdr; s.vhdr,20,True,eligible
+Subject_07qkz+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,334.267,2.0,good,2,physio_s_merged.vhdr; s.vhdr,22,True,eligible
 Subject_07qkz+,exercise,R4,post_intervention,4,R4_post_intervention_behavior,329.269,0.670473078243017,partial,1,cog.vhdr,7,False,coverage_below_threshold
 Subject_07qkz+,rest,R1,baseline,1,R1_baseline_behavior,355.453,0.8137081414420473,partial,1,1.vhdr,9,True,eligible
 Subject_07qkz+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,337.481,1.0,good,1,1.vhdr,11,True,eligible
 Subject_07qkz+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,355.531,1.0,good,1,1.vhdr,11,True,eligible
 Subject_07qkz+,rest,R4,post_intervention,4,R4_post_intervention_behavior,334.384,1.0,good,1,1.vhdr,11,True,eligible
-Subject_08lj++,exercise,R1,baseline,1,R1_baseline_behavior,337.176,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_08lj++,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,339.005,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_08lj++,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,344.092,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_08lj++,exercise,R4,post_intervention,4,R4_post_intervention_behavior,324.833,0.0,missing,0,,0,False,coverage_below_threshold
-Subject_08lj++,rest,R1,baseline,1,R1_baseline_behavior,344.652,0.8771920662001091,partial,1,1.vhdr,10,True,eligible
-Subject_08lj++,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,344.908,1.0,good,1,1.vhdr,11,True,eligible
-Subject_08lj++,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,343.191,1.0,good,1,1.vhdr,11,True,eligible
-Subject_08lj++,rest,R4,post_intervention,4,R4_post_intervention_behavior,367.253,0.0,missing,0,,0,False,coverage_below_threshold
-Subject_09hw,exercise,R1,baseline,1,R1_baseline_behavior,363.112,1.0,good,1,s1.vhdr,12,True,eligible
-Subject_09hw,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,363.67,1.0,good,1,s1.vhdr,12,True,eligible
-Subject_09hw,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,337.089,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_09hw,exercise,R4,post_intervention,4,R4_post_intervention_behavior,336.046,1.0,good,1,s2.vhdr,11,True,eligible
-Subject_10lyr,exercise,R1,baseline,1,R1_baseline_behavior,326.718,1.0,good,1,s.vhdr,10,True,eligible
-Subject_10lyr,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,331.382,1.0,good,1,s.vhdr,11,True,eligible
-Subject_10lyr,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,314.98,1.0,good,1,s.vhdr,10,True,eligible
-Subject_10lyr,exercise,R4,post_intervention,4,R4_post_intervention_behavior,323.088,0.9591473530431336,good,1,s3.vhdr,10,True,eligible
-Subject_11gzc+,exercise,R1,baseline,1,R1_baseline_behavior,346.487,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_11gzc+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,324.93,1.0,good,1,s2.vhdr,10,True,eligible
-Subject_11gzc+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,320.806,1.0,good,1,s2.vhdr,10,True,eligible
+Subject_08lj+,exercise,R1,baseline,1,R1_baseline_behavior,337.176,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,22,True,eligible
+Subject_08lj+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,339.005,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,22,True,eligible
+Subject_08lj+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,344.092,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,22,True,eligible
+Subject_08lj+,exercise,R4,post_intervention,4,R4_post_intervention_behavior,324.833,0.0,missing,0,,0,False,coverage_below_threshold
+Subject_08lj+,rest,R1,baseline,1,R1_baseline_behavior,344.652,0.8771920662001091,partial,1,1.vhdr,10,True,eligible
+Subject_08lj+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,344.908,1.0,good,1,1.vhdr,11,True,eligible
+Subject_08lj+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,343.191,1.0,good,1,1.vhdr,11,True,eligible
+Subject_08lj+,rest,R4,post_intervention,4,R4_post_intervention_behavior,367.253,0.0,missing,0,,0,False,coverage_below_threshold
+Subject_09hw-,exercise,R1,baseline,1,R1_baseline_behavior,363.112,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,24,True,eligible
+Subject_09hw-,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,363.67,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,24,True,eligible
+Subject_09hw-,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,337.089,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,22,True,eligible
+Subject_09hw-,exercise,R4,post_intervention,4,R4_post_intervention_behavior,336.046,1.5319926438642326,good,2,physio_s_merged.vhdr; s2.vhdr,16,True,eligible
+Subject_10lyr+,exercise,R1,baseline,1,R1_baseline_behavior,326.718,2.0,good,2,physio_s_merged.vhdr; s.vhdr,20,True,eligible
+Subject_10lyr+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,331.382,2.0,good,2,physio_s_merged.vhdr; s.vhdr,22,True,eligible
+Subject_10lyr+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,314.98,2.0,good,2,physio_s_merged.vhdr; s.vhdr,20,True,eligible
+Subject_10lyr+,exercise,R4,post_intervention,4,R4_post_intervention_behavior,323.088,1.640704699648393,good,2,physio_s_merged.vhdr; s3.vhdr,17,True,eligible
+Subject_10lyr+,rest,R1,baseline,1,R1_baseline_behavior,310.635,0.8257054098862009,partial,1,1.vhdr,8,True,eligible
+Subject_10lyr+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,302.189,1.0,good,1,1.vhdr,10,True,eligible
+Subject_10lyr+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,330.428,1.0,good,1,1.vhdr,11,True,eligible
+Subject_10lyr+,rest,R4,post_intervention,4,R4_post_intervention_behavior,320.765,1.0,good,1,1.vhdr,10,True,eligible
+Subject_11gzc+,exercise,R1,baseline,1,R1_baseline_behavior,346.487,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,22,True,eligible
+Subject_11gzc+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,324.93,2.0,good,2,physio_s_merged.vhdr; s2.vhdr,20,True,eligible
+Subject_11gzc+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,320.806,2.0,good,2,physio_s_merged.vhdr; s2.vhdr,20,True,eligible
 Subject_11gzc+,exercise,R4,post_intervention,4,R4_post_intervention_behavior,304.39,0.0,missing,0,,0,False,coverage_below_threshold
-Subject_11gzc+,rest,R1,baseline,1,R1_baseline_behavior,301.811,0.8266232841082665,partial,1,1.vhdr,8,True,eligible
-Subject_11gzc+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,313.822,1.0,good,1,2.vhdr,10,True,eligible
-Subject_11gzc+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,307.956,1.0,good,1,2.vhdr,10,True,eligible
+Subject_11gzc+,rest,R1,baseline,1,R1_baseline_behavior,301.811,1.653246568216533,good,2,1.vhdr; physio_merged.vhdr,16,True,eligible
+Subject_11gzc+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,313.822,2.0,good,2,2.vhdr; physio_merged.vhdr,20,True,eligible
+Subject_11gzc+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,307.956,2.0,good,2,2.vhdr; physio_merged.vhdr,20,True,eligible
 Subject_11gzc+,rest,R4,post_intervention,4,R4_post_intervention_behavior,309.982,1.0,good,1,2.vhdr,10,True,eligible
 Subject_12wgl+,exercise,R1,baseline,1,R1_baseline_behavior,313.297,0.899647937899182,partial,1,s1.vhdr,9,True,eligible
 Subject_12wgl+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,321.173,1.0,good,1,s1.vhdr,10,True,eligible
@@ -71,15 +79,55 @@ Subject_12wgl+,rest,R1,baseline,1,R1_baseline_behavior,306.579,0.915816151791218
 Subject_12wgl+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,312.421,1.0,good,1,s.vhdr,10,True,eligible
 Subject_12wgl+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,302.535,1.0,good,1,s.vhdr,10,True,eligible
 Subject_12wgl+,rest,R4,post_intervention,4,R4_post_intervention_behavior,309.687,1.0,good,1,s.vhdr,10,True,eligible
-Subject_13xzh,exercise,R1,baseline,1,R1_baseline_behavior,369.502,0.9238163798842766,partial,1,s1.vhdr,11,True,eligible
-Subject_13xzh,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,336.359,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_13xzh,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,336.223,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_13xzh,exercise,R4,post_intervention,4,R4_post_intervention_behavior,342.416,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_14yyw,exercise,R1,baseline,1,R1_baseline_behavior,361.298,1.0,good,1,s.vhdr,12,True,eligible
-Subject_14yyw,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,347.494,1.0,good,1,s.vhdr,11,True,eligible
-Subject_14yyw,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,338.011,1.0,good,1,s.vhdr,11,True,eligible
-Subject_14yyw,exercise,R4,post_intervention,4,R4_post_intervention_behavior,334.061,0.6903230248367814,partial,1,s1.vhdr,7,False,coverage_below_threshold
-Subject_15tsc,exercise,R1,baseline,1,R1_baseline_behavior,358.287,1.0,good,1,s1.vhdr,11,True,eligible
-Subject_15tsc,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,327.98,1.0,good,1,s1.vhdr,10,True,eligible
-Subject_15tsc,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,328.008,1.0,good,1,s1.vhdr,10,True,eligible
-Subject_15tsc,exercise,R4,post_intervention,4,R4_post_intervention_behavior,334.706,1.0,good,1,S2.vhdr,11,True,eligible
+Subject_13xzh-,exercise,R1,baseline,1,R1_baseline_behavior,369.502,0.9238163798842766,partial,1,s1.vhdr,11,True,eligible
+Subject_13xzh-,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,336.359,1.0,good,1,s1.vhdr,11,True,eligible
+Subject_13xzh-,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,336.223,1.0,good,1,s1.vhdr,11,True,eligible
+Subject_13xzh-,exercise,R4,post_intervention,4,R4_post_intervention_behavior,342.416,1.0,good,1,s1.vhdr,11,True,eligible
+Subject_14yyw,exercise,R1,baseline,1,R1_baseline_behavior,361.298,2.0,good,2,physio_s_merged.vhdr; s.vhdr,24,True,eligible
+Subject_14yyw,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,347.494,2.0,good,2,physio_s_merged.vhdr; s.vhdr,22,True,eligible
+Subject_14yyw,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,338.011,2.0,good,2,physio_s_merged.vhdr; s.vhdr,22,True,eligible
+Subject_14yyw,exercise,R4,post_intervention,4,R4_post_intervention_behavior,334.061,1.0272405339144648,good,2,physio_s_merged.vhdr; s1.vhdr,10,True,eligible
+Subject_14yyw,rest,R1,baseline,1,R1_baseline_behavior,331.75,0.8698085908063301,partial,1,1.vhdr,9,True,eligible
+Subject_14yyw,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,336.117,1.0,good,1,1.vhdr,11,True,eligible
+Subject_14yyw,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,337.733,1.0,good,1,1.vhdr,11,True,eligible
+Subject_14yyw,rest,R4,post_intervention,4,R4_post_intervention_behavior,346.278,1.0,good,1,1.vhdr,11,True,eligible
+Subject_15tsc+,exercise,R1,baseline,1,R1_baseline_behavior,358.287,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,22,True,eligible
+Subject_15tsc+,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,327.98,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,20,True,eligible
+Subject_15tsc+,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,328.008,2.0,good,2,physio_s_merged.vhdr; s1.vhdr,20,True,eligible
+Subject_15tsc+,exercise,R4,post_intervention,4,R4_post_intervention_behavior,334.706,1.7717937533238124,good,2,physio_s_merged.vhdr; S2.vhdr,19,True,eligible
+Subject_15tsc+,rest,R1,baseline,1,R1_baseline_behavior,352.521,0.5646699061899858,partial,1,1.vhdr,6,False,coverage_below_threshold
+Subject_15tsc+,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,340.153,1.0,good,1,1.vhdr,11,True,eligible
+Subject_15tsc+,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,324.561,1.0,good,1,1.vhdr,10,True,eligible
+Subject_15tsc+,rest,R4,post_intervention,4,R4_post_intervention_behavior,328.126,1.0,good,1,1.vhdr,10,True,eligible
+Subject_16wya,exercise,R1,baseline,1,R1_baseline_behavior,334.892,0.0,missing,0,,0,False,coverage_below_threshold
+Subject_16wya,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,309.435,0.0,missing,0,,0,False,coverage_below_threshold
+Subject_16wya,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,325.575,0.0,missing,0,,0,False,coverage_below_threshold
+Subject_16wya,exercise,R4,post_intervention,4,R4_post_intervention_behavior,309.841,0.0,missing,0,,0,False,coverage_below_threshold
+Subject_17zjz,exercise,R1,baseline,1,R1_baseline_behavior,337.644,0.7263004821646467,partial,1,s.vhdr,8,False,coverage_below_threshold
+Subject_17zjz,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,302.608,1.0,good,1,s.vhdr,10,True,eligible
+Subject_17zjz,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,313.491,1.0,good,1,s.vhdr,10,True,eligible
+Subject_17zjz,exercise,R4,post_intervention,4,R4_post_intervention_behavior,312.557,0.7707458159631683,partial,1,s.vhdr,8,False,coverage_below_threshold
+Subject_17zjz,rest,R1,baseline,1,R1_baseline_behavior,321.808,0.7950641376224333,partial,1,1.vhdr,8,False,coverage_below_threshold
+Subject_17zjz,rest,R2,fatigue_1,2,R2_post_fatigue1_behavior,289.4,1.0,good,1,1.vhdr,9,True,eligible
+Subject_17zjz,rest,R3,fatigue_2,3,R3_post_fatigue2_behavior,322.454,1.0,good,1,1.vhdr,10,True,eligible
+Subject_17zjz,rest,R4,post_intervention,4,R4_post_intervention_behavior,304.877,0.0299366629821206,limited,1,1.vhdr,0,False,coverage_below_threshold
+Subject_18csy,exercise,R1,baseline,1,R1_baseline_behavior,343.017,1.469979622001242,good,2,physio_s_merged.vhdr; s.vhdr,16,True,eligible
+Subject_18csy,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,333.352,2.0,good,2,physio_s_merged.vhdr; s2.vhdr,22,True,eligible
+Subject_18csy,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,338.798,2.0,good,2,physio_s_merged.vhdr; s2.vhdr,22,True,eligible
+Subject_18csy,exercise,R4,post_intervention,4,R4_post_intervention_behavior,312.809,0.9152741768938872,partial,2,physio_s_merged.vhdr; s2.vhdr,8,True,eligible
+Subject_19lyx,exercise,R1,baseline,1,R1_baseline_behavior,386.324,1.0,good,1,s.vhdr,12,True,eligible
+Subject_19lyx,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,327.408,1.0,good,1,s.vhdr,10,True,eligible
+Subject_19lyx,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,327.02,1.0,good,1,s.vhdr,10,True,eligible
+Subject_19lyx,exercise,R4,post_intervention,4,R4_post_intervention_behavior,316.473,1.0,good,1,s.vhdr,10,True,eligible
+Subject_20lyq,exercise,R1,baseline,1,R1_baseline_behavior,321.987,1.0,good,1,s.vhdr,10,True,eligible
+Subject_20lyq,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,301.549,1.0,good,1,s.vhdr,10,True,eligible
+Subject_20lyq,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,313.556,1.0,good,1,s.vhdr,10,True,eligible
+Subject_20lyq,exercise,R4,post_intervention,4,R4_post_intervention_behavior,307.782,0.0,missing,0,,0,False,coverage_below_threshold
+Subject_21qjy,exercise,R1,baseline,1,R1_baseline_behavior,348.304,0.9573849281087786,good,1,s.vhdr,11,True,eligible
+Subject_21qjy,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,335.495,1.0,good,1,s.vhdr,11,True,eligible
+Subject_21qjy,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,331.064,1.0,good,1,s.vhdr,11,True,eligible
+Subject_21qjy,exercise,R4,post_intervention,4,R4_post_intervention_behavior,334.847,1.0,good,1,s.vhdr,11,True,eligible
+Subject_22tzl,exercise,R1,baseline,1,R1_baseline_behavior,329.988,0.9906239014752052,good,1,s.vhdr,10,True,eligible
+Subject_22tzl,exercise,R2,fatigue_1,2,R2_post_fatigue1_behavior,327.284,1.0,good,1,s.vhdr,10,True,eligible
+Subject_22tzl,exercise,R3,fatigue_2,3,R3_post_fatigue2_behavior,325.315,1.0,good,1,s.vhdr,10,True,eligible
+Subject_22tzl,exercise,R4,post_intervention,4,R4_post_intervention_behavior,325.669,1.0,good,1,s.vhdr,10,True,eligible

@@ -1,18 +1,25 @@
 ﻿subject,condition,window_type,window_name,window_round,window_start_ms,window_end_ms,window_duration_s,overlap_segment_count,overlap_segment_files,coverage_s,coverage_ratio,coverage_status,overlap_comment_hints
-Subject_01gtz,rest,behavior_task,R1_baseline_behavior,1,1779152192277,1779152524865,332.588,1,Untitled.vhdr,332.588,1.0,good,Untitled.vhdr[1]
-Subject_01gtz,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779152524865,1779155565780,3040.915,1,Untitled.vhdr,3040.915,1.0,good,Untitled.vhdr[1]
-Subject_01gtz,rest,behavior_task,R2_post_fatigue1_behavior,2,1779155565780,1779155902868,337.088,1,Untitled.vhdr,337.088,1.0,good,Untitled.vhdr[1]
-Subject_01gtz,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779155902868,1779159053201,3150.333,2,Untitled.vhdr; Untitled2.vhdr,3119.638,0.990256585573652,good,Untitled.vhdr[1] | Untitled2.vhdr[1; 1; 1; xiuxi; xiuxi; playphone]
-Subject_01gtz,rest,behavior_task,R3_post_fatigue2_behavior,3,1779159053201,1779159401052,347.851,1,Untitled2.vhdr,347.851,1.0,good,Untitled2.vhdr[1; 1; 1; xiuxi; xiuxi; playphone]
-Subject_01gtz,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779159401052,1779161166287,1765.235,1,Untitled2.vhdr,1765.235,1.0,good,Untitled2.vhdr[1; 1; 1; xiuxi; xiuxi; playphone]
-Subject_01gtz,rest,behavior_task,R4_post_intervention_behavior,4,1779161166287,1779161503178,336.891,2,s.vhdr; Untitled2.vhdr,274.254,0.8140733946588066,partial,Untitled2.vhdr[1; 1; 1; xiuxi; xiuxi; playphone]
-Subject_02zbh,rest,behavior_task,R1_baseline_behavior,1,1779185339652,1779185490831,151.179,1,1.vhdr,137.075,0.9067066193055913,partial,1.vhdr[xiiuxi]
-Subject_02zbh,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779185490831,1779189215187,3724.356,1,1.vhdr,3724.356,1.0,good,1.vhdr[xiiuxi]
-Subject_02zbh,rest,behavior_task,R2_post_fatigue1_behavior,2,1779189215187,1779189573915,358.728,1,1.vhdr,358.728,1.0,good,1.vhdr[xiiuxi]
-Subject_02zbh,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779189573915,1779192927372,3353.457,1,1.vhdr,3353.457,1.0,good,1.vhdr[xiiuxi]
-Subject_02zbh,rest,behavior_task,R3_post_fatigue2_behavior,3,1779192927372,1779193261474,334.102,1,1.vhdr,334.102,1.0,good,1.vhdr[xiiuxi]
-Subject_02zbh,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779193261474,1779194913691,1652.217,1,1.vhdr,1546.982,0.93630679263075,partial,1.vhdr[xiiuxi]
-Subject_02zbh,rest,behavior_task,R4_post_intervention_behavior,4,1779194913691,1779195250987,337.296,0,,0,0.0,missing,
+Subject_01gtz-,rest,behavior_task,R1_baseline_behavior,1,1779152192277,1779152524865,332.588,2,physio_merged.vhdr; Untitled.vhdr,665.176,2.0,good,physio_merged.vhdr[1; 1; 1; 1; xiuxi; xiuxi; playphone] | Untitled.vhdr[1]
+Subject_01gtz-,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779152524865,1779155565780,3040.915,2,physio_merged.vhdr; Untitled.vhdr,6081.83,2.0,good,physio_merged.vhdr[1; 1; 1; 1; xiuxi; xiuxi; playphone] | Untitled.vhdr[1]
+Subject_01gtz-,rest,behavior_task,R2_post_fatigue1_behavior,2,1779155565780,1779155902868,337.088,2,physio_merged.vhdr; Untitled.vhdr,674.176,2.0,good,physio_merged.vhdr[1; 1; 1; 1; xiuxi; xiuxi; playphone] | Untitled.vhdr[1]
+Subject_01gtz-,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779155902868,1779159053201,3150.333,3,physio_merged.vhdr; Untitled.vhdr; Untitled2.vhdr,6269.971,1.9902565855736518,good,physio_merged.vhdr[1; 1; 1; 1; xiuxi; xiuxi; playphone] | Untitled.vhdr[1] | Untitled2.vhdr[1; 1; 1; xiuxi; xiuxi; playphone]
+Subject_01gtz-,rest,behavior_task,R3_post_fatigue2_behavior,3,1779159053201,1779159401052,347.851,2,physio_merged.vhdr; Untitled2.vhdr,695.702,2.0,good,physio_merged.vhdr[1; 1; 1; 1; xiuxi; xiuxi; playphone] | Untitled2.vhdr[1; 1; 1; xiuxi; xiuxi; playphone]
+Subject_01gtz-,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779159401052,1779161166287,1765.235,2,physio_merged.vhdr; Untitled2.vhdr,3530.47,2.0,good,physio_merged.vhdr[1; 1; 1; 1; xiuxi; xiuxi; playphone] | Untitled2.vhdr[1; 1; 1; xiuxi; xiuxi; playphone]
+Subject_01gtz-,rest,behavior_task,R4_post_intervention_behavior,4,1779161166287,1779161503178,336.891,3,physio_merged.vhdr; s.vhdr; Untitled2.vhdr,611.145,1.8140733946588063,good,physio_merged.vhdr[1; 1; 1; 1; xiuxi; xiuxi; playphone] | Untitled2.vhdr[1; 1; 1; xiuxi; xiuxi; playphone]
+Subject_02zbh+,exercise,behavior_task,R1_baseline_behavior,1,1780135015205,1780135333949,318.744,1,s.vhdr,318.744,1.0,good,
+Subject_02zbh+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1780135333949,1780138955827,3621.878,1,s.vhdr,3621.878,1.0,good,
+Subject_02zbh+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1780138955827,1780139267491,311.664,1,s.vhdr,311.664,1.0,good,
+Subject_02zbh+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1780139267491,1780142880521,3613.03,1,s.vhdr,3613.03,1.0,good,
+Subject_02zbh+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1780142880521,1780143216295,335.774,1,s.vhdr,335.774,1.0,good,
+Subject_02zbh+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1780143216295,1780145025750,1809.455,1,s.vhdr,1809.455,1.0,good,
+Subject_02zbh+,exercise,behavior_task,R4_post_intervention_behavior,4,1780145025750,1780145364318,338.568,1,s.vhdr,338.568,1.0,good,
+Subject_02zbh+,rest,behavior_task,R1_baseline_behavior,1,1779185339652,1779185490831,151.179,1,1.vhdr,137.075,0.9067066193055913,partial,1.vhdr[xiiuxi]
+Subject_02zbh+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779185490831,1779189215187,3724.356,1,1.vhdr,3724.356,1.0,good,1.vhdr[xiiuxi]
+Subject_02zbh+,rest,behavior_task,R2_post_fatigue1_behavior,2,1779189215187,1779189573915,358.728,1,1.vhdr,358.728,1.0,good,1.vhdr[xiiuxi]
+Subject_02zbh+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779189573915,1779192927372,3353.457,1,1.vhdr,3353.457,1.0,good,1.vhdr[xiiuxi]
+Subject_02zbh+,rest,behavior_task,R3_post_fatigue2_behavior,3,1779192927372,1779193261474,334.102,1,1.vhdr,334.102,1.0,good,1.vhdr[xiiuxi]
+Subject_02zbh+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779193261474,1779194913691,1652.217,1,1.vhdr,1546.982,0.93630679263075,partial,1.vhdr[xiiuxi]
+Subject_02zbh+,rest,behavior_task,R4_post_intervention_behavior,4,1779194913691,1779195250987,337.296,0,,0,0.0,missing,
 Subject_03ysn+,exercise,behavior_task,R1_baseline_behavior,1,1779358216471,1779358529522,313.051,1,s.vhdr,313.051,1.0,good,s.vhdr[qixing; xiuxi]
 Subject_03ysn+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779358529522,1779362142900,3613.378,1,s.vhdr,3613.378,1.0,good,s.vhdr[qixing; xiuxi]
 Subject_03ysn+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779362142900,1779362448322,305.422,1,s.vhdr,305.422,1.0,good,s.vhdr[qixing; xiuxi]
@@ -21,18 +28,18 @@ Subject_03ysn+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779366057362,
 Subject_03ysn+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779366393346,1779368206369,1813.023,1,s.vhdr,1813.023,1.0,good,s.vhdr[qixing; xiuxi]
 Subject_03ysn+,exercise,behavior_task,R4_post_intervention_behavior,4,1779368206369,1779368523751,317.382,1,s.vhdr,191.194,0.6024097144765613,partial,s.vhdr[qixing; xiuxi]
 Subject_03ysn+,rest,behavior_task,R1_baseline_behavior,1,1779275075067,1779275437289,362.222,0,,0,0.0,missing,
-Subject_03ysn+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779275437289,1779279333848,3896.559,1,1.vhdr,3774.132,0.9685807400837508,good,1.vhdr[yijieduan]
-Subject_03ysn+,rest,behavior_task,R2_post_fatigue1_behavior,2,1779279333848,1779279667118,333.27,1,1.vhdr,333.27,1.0,good,1.vhdr[yijieduan]
-Subject_03ysn+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779279667118,1779283568014,3900.896,2,1.vhdr; 2.vhdr,3570.148,0.9152122999433976,partial,1.vhdr[yijieduan] | 2.vhdr[xiuxi; biyanxiuxi]
-Subject_03ysn+,rest,behavior_task,R3_post_fatigue2_behavior,3,1779283568014,1779283917350,349.336,1,2.vhdr,349.336,1.0,good,2.vhdr[xiuxi; biyanxiuxi]
-Subject_03ysn+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779283917350,1779285734660,1817.31,1,2.vhdr,1467.294,0.807398847747495,partial,2.vhdr[xiuxi; biyanxiuxi]
+Subject_03ysn+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779275437289,1779279333848,3896.559,2,1.vhdr; physio_merged.vhdr,7548.264,1.9371614801675017,good,1.vhdr[yijieduan] | physio_merged.vhdr[yijieduan; xiuxi; biyanxiuxi]
+Subject_03ysn+,rest,behavior_task,R2_post_fatigue1_behavior,2,1779279333848,1779279667118,333.27,2,1.vhdr; physio_merged.vhdr,666.54,2.0,good,1.vhdr[yijieduan] | physio_merged.vhdr[yijieduan; xiuxi; biyanxiuxi]
+Subject_03ysn+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779279667118,1779283568014,3900.896,3,1.vhdr; 2.vhdr; physio_merged.vhdr,7471.044,1.9152122999433976,good,1.vhdr[yijieduan] | 2.vhdr[xiuxi; biyanxiuxi] | physio_merged.vhdr[yijieduan; xiuxi; biyanxiuxi]
+Subject_03ysn+,rest,behavior_task,R3_post_fatigue2_behavior,3,1779283568014,1779283917350,349.336,2,2.vhdr; physio_merged.vhdr,698.672,2.0,good,2.vhdr[xiuxi; biyanxiuxi] | physio_merged.vhdr[yijieduan; xiuxi; biyanxiuxi]
+Subject_03ysn+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779283917350,1779285734660,1817.31,2,2.vhdr; physio_merged.vhdr,2603.84,1.4327990271335107,good,2.vhdr[xiuxi; biyanxiuxi] | physio_merged.vhdr[yijieduan; xiuxi; biyanxiuxi]
 Subject_03ysn+,rest,behavior_task,R4_post_intervention_behavior,4,1779285734660,1779286054757,320.097,0,,0,0.0,missing,
-Subject_04fy+,exercise,behavior_task,R1_baseline_behavior,1,1779670462949,1779670780889,317.94,1,s1.vhdr,317.94,1.0,good,
-Subject_04fy+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779670780889,1779674399107,3618.218,1,s1.vhdr,3618.218,1.0,good,
-Subject_04fy+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779674399107,1779674717220,318.113,1,s1.vhdr,318.113,1.0,good,
-Subject_04fy+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779674717220,1779678334121,3616.901,1,s1.vhdr,3616.901,1.0,good,
-Subject_04fy+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779678334121,1779678645290,311.169,1,s1.vhdr,311.169,1.0,good,
-Subject_04fy+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779678645290,1779680451750,1806.46,3,s1.vhdr; s2.vhdr; s3.vhdr,1613.368,0.8931102819879765,partial,
+Subject_04fy+,exercise,behavior_task,R1_baseline_behavior,1,1779670462949,1779670780889,317.94,2,physio_s_merged.vhdr; s1.vhdr,635.88,2.0,good,
+Subject_04fy+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779670780889,1779674399107,3618.218,2,physio_s_merged.vhdr; s1.vhdr,7236.436,2.0,good,
+Subject_04fy+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779674399107,1779674717220,318.113,2,physio_s_merged.vhdr; s1.vhdr,636.226,2.0,good,
+Subject_04fy+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779674717220,1779678334121,3616.901,2,physio_s_merged.vhdr; s1.vhdr,7233.802,2.0,good,
+Subject_04fy+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779678334121,1779678645290,311.169,2,physio_s_merged.vhdr; s1.vhdr,622.338,2.0,good,
+Subject_04fy+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779678645290,1779680451750,1806.46,4,physio_s_merged.vhdr; s1.vhdr; s2.vhdr; s3.vhdr,3211.6890000000003,1.7778910133631525,good,
 Subject_04fy+,exercise,behavior_task,R4_post_intervention_behavior,4,1779680451750,1779680765149,313.399,0,,0,0.0,missing,
 Subject_04fy+,rest,behavior_task,R1_baseline_behavior,1,1779326652437,1779327089903,437.466,1,1.vhdr,437.466,1.0,good,1.vhdr[xiuxi; jingzuo]
 Subject_04fy+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779327089903,1779330706195,3616.292,1,1.vhdr,3616.292,1.0,good,1.vhdr[xiuxi; jingzuo]
@@ -41,26 +48,26 @@ Subject_04fy+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,17793310
 Subject_04fy+,rest,behavior_task,R3_post_fatigue2_behavior,3,1779334635040,1779334960621,325.581,1,1.vhdr,325.581,1.0,good,1.vhdr[xiuxi; jingzuo]
 Subject_04fy+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779334960621,1779336773942,1813.321,1,1.vhdr,1813.321,1.0,good,1.vhdr[xiuxi; jingzuo]
 Subject_04fy+,rest,behavior_task,R4_post_intervention_behavior,4,1779336773942,1779337092101,318.159,1,1.vhdr,138.112,0.4340974167004548,limited,1.vhdr[xiuxi; jingzuo]
-Subject_05hjz,rest,behavior_task,R1_baseline_behavior,1,1779411078927,1779411402506,323.579,1,1.vhdr,307.168,0.9492828644627742,partial,1.vhdr[1jieduan; xiuxi]
-Subject_05hjz,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779411402506,1779415140402,3737.896,1,1.vhdr,3737.896,1.0,good,1.vhdr[1jieduan; xiuxi]
-Subject_05hjz,rest,behavior_task,R2_post_fatigue1_behavior,2,1779415140402,1779415463930,323.528,1,1.vhdr,323.528,1.0,good,1.vhdr[1jieduan; xiuxi]
-Subject_05hjz,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779415463930,1779419087030,3623.1,1,1.vhdr,3623.1,1.0,good,1.vhdr[1jieduan; xiuxi]
-Subject_05hjz,rest,behavior_task,R3_post_fatigue2_behavior,3,1779419087030,1779419390651,303.621,1,1.vhdr,303.621,1.0,good,1.vhdr[1jieduan; xiuxi]
-Subject_05hjz,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779419390651,1779421035133,1644.482,1,1.vhdr,1644.482,1.0,good,1.vhdr[1jieduan; xiuxi]
-Subject_05hjz,rest,behavior_task,R4_post_intervention_behavior,4,1779421035133,1779421354058,318.925,1,1.vhdr,190.925,0.5986517206239712,partial,1.vhdr[1jieduan; xiuxi]
-Subject_06kzk,rest,behavior_task,R1_baseline_behavior,1,1779444274539,1779444631028,356.489,1,1.vhdr,356.489,1.0,good,
-Subject_06kzk,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779444631028,1779448279942,3648.914,1,1.vhdr,3648.914,1.0,good,
-Subject_06kzk,rest,behavior_task,R2_post_fatigue1_behavior,2,1779448279942,1779448628519,348.577,1,1.vhdr,348.577,1.0,good,
-Subject_06kzk,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779448628519,1779452256798,3628.279,1,1.vhdr,3628.279,1.0,good,
-Subject_06kzk,rest,behavior_task,R3_post_fatigue2_behavior,3,1779452256798,1779452601856,345.058,1,1.vhdr,345.058,1.0,good,
-Subject_06kzk,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779452601856,1779454415254,1813.398,1,1.vhdr,1813.398,1.0,good,
-Subject_06kzk,rest,behavior_task,R4_post_intervention_behavior,4,1779454415254,1779454844637,429.383,1,1.vhdr,429.383,1.0,good,
-Subject_07qkz+,exercise,behavior_task,R1_baseline_behavior,1,1779584837455,1779585178928,341.473,1,s.vhdr,341.473,1.0,good,s.vhdr[USB Error - 09:25:59.334853]
-Subject_07qkz+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779585178928,1779588797213,3618.285,1,s.vhdr,3618.285,1.0,good,s.vhdr[USB Error - 09:25:59.334853]
-Subject_07qkz+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779588797213,1779589114702,317.489,1,s.vhdr,317.489,1.0,good,s.vhdr[USB Error - 09:25:59.334853]
-Subject_07qkz+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779589114702,1779592739931,3625.229,1,s.vhdr,3625.229,1.0,good,s.vhdr[USB Error - 09:25:59.334853]
-Subject_07qkz+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779592739931,1779593074198,334.267,1,s.vhdr,334.267,1.0,good,s.vhdr[USB Error - 09:25:59.334853]
-Subject_07qkz+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779593074198,1779594891225,1817.027,3,s.vhdr; s1.vhdr; s2.vhdr,1517.0400000000002,0.8349022881883429,partial,s.vhdr[USB Error - 09:25:59.334853]
+Subject_05hjz-,rest,behavior_task,R1_baseline_behavior,1,1779411078927,1779411402506,323.579,1,1.vhdr,307.168,0.9492828644627742,partial,1.vhdr[1jieduan; xiuxi]
+Subject_05hjz-,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779411402506,1779415140402,3737.896,1,1.vhdr,3737.896,1.0,good,1.vhdr[1jieduan; xiuxi]
+Subject_05hjz-,rest,behavior_task,R2_post_fatigue1_behavior,2,1779415140402,1779415463930,323.528,1,1.vhdr,323.528,1.0,good,1.vhdr[1jieduan; xiuxi]
+Subject_05hjz-,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779415463930,1779419087030,3623.1,1,1.vhdr,3623.1,1.0,good,1.vhdr[1jieduan; xiuxi]
+Subject_05hjz-,rest,behavior_task,R3_post_fatigue2_behavior,3,1779419087030,1779419390651,303.621,1,1.vhdr,303.621,1.0,good,1.vhdr[1jieduan; xiuxi]
+Subject_05hjz-,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779419390651,1779421035133,1644.482,1,1.vhdr,1644.482,1.0,good,1.vhdr[1jieduan; xiuxi]
+Subject_05hjz-,rest,behavior_task,R4_post_intervention_behavior,4,1779421035133,1779421354058,318.925,1,1.vhdr,190.925,0.5986517206239712,partial,1.vhdr[1jieduan; xiuxi]
+Subject_06kzk-,rest,behavior_task,R1_baseline_behavior,1,1779444274539,1779444631028,356.489,1,1.vhdr,356.489,1.0,good,
+Subject_06kzk-,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779444631028,1779448279942,3648.914,1,1.vhdr,3648.914,1.0,good,
+Subject_06kzk-,rest,behavior_task,R2_post_fatigue1_behavior,2,1779448279942,1779448628519,348.577,1,1.vhdr,348.577,1.0,good,
+Subject_06kzk-,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779448628519,1779452256798,3628.279,1,1.vhdr,3628.279,1.0,good,
+Subject_06kzk-,rest,behavior_task,R3_post_fatigue2_behavior,3,1779452256798,1779452601856,345.058,1,1.vhdr,345.058,1.0,good,
+Subject_06kzk-,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779452601856,1779454415254,1813.398,1,1.vhdr,1813.398,1.0,good,
+Subject_06kzk-,rest,behavior_task,R4_post_intervention_behavior,4,1779454415254,1779454844637,429.383,1,1.vhdr,429.383,1.0,good,
+Subject_07qkz+,exercise,behavior_task,R1_baseline_behavior,1,1779584837455,1779585178928,341.473,2,physio_s_merged.vhdr; s.vhdr,682.946,2.0,good,physio_s_merged.vhdr[USB Error - 09:25:59.334853] | s.vhdr[USB Error - 09:25:59.334853]
+Subject_07qkz+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779585178928,1779588797213,3618.285,2,physio_s_merged.vhdr; s.vhdr,7236.57,2.0,good,physio_s_merged.vhdr[USB Error - 09:25:59.334853] | s.vhdr[USB Error - 09:25:59.334853]
+Subject_07qkz+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779588797213,1779589114702,317.489,2,physio_s_merged.vhdr; s.vhdr,634.978,2.0,good,physio_s_merged.vhdr[USB Error - 09:25:59.334853] | s.vhdr[USB Error - 09:25:59.334853]
+Subject_07qkz+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779589114702,1779592739931,3625.229,2,physio_s_merged.vhdr; s.vhdr,7250.458,2.0,good,physio_s_merged.vhdr[USB Error - 09:25:59.334853] | s.vhdr[USB Error - 09:25:59.334853]
+Subject_07qkz+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779592739931,1779593074198,334.267,2,physio_s_merged.vhdr; s.vhdr,668.534,2.0,good,physio_s_merged.vhdr[USB Error - 09:25:59.334853] | s.vhdr[USB Error - 09:25:59.334853]
+Subject_07qkz+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779593074198,1779594891225,1817.027,4,physio_s_merged.vhdr; s.vhdr; s1.vhdr; s2.vhdr,3263.1600000000003,1.795878652326025,good,physio_s_merged.vhdr[USB Error - 09:25:59.334853] | s.vhdr[USB Error - 09:25:59.334853]
 Subject_07qkz+,exercise,behavior_task,R4_post_intervention_behavior,4,1779594891225,1779595220494,329.269,1,cog.vhdr,220.766,0.670473078243017,partial,
 Subject_07qkz+,rest,behavior_task,R1_baseline_behavior,1,1779500129517,1779500484970,355.453,1,1.vhdr,289.235,0.8137081414420473,partial,
 Subject_07qkz+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779500484970,1779504105729,3620.759,1,1.vhdr,3620.759,1.0,good,
@@ -69,47 +76,54 @@ Subject_07qkz+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779504
 Subject_07qkz+,rest,behavior_task,R3_post_fatigue2_behavior,3,1779508065735,1779508421266,355.531,1,1.vhdr,355.531,1.0,good,
 Subject_07qkz+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779508421266,1779510237043,1815.777,1,1.vhdr,1815.777,1.0,good,
 Subject_07qkz+,rest,behavior_task,R4_post_intervention_behavior,4,1779510237043,1779510571427,334.384,1,1.vhdr,334.384,1.0,good,
-Subject_08lj++,exercise,behavior_task,R1_baseline_behavior,1,1779617206902,1779617544078,337.176,1,s1.vhdr,337.176,1.0,good,
-Subject_08lj++,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779617544078,1779621154700,3610.622,1,s1.vhdr,3610.622,1.0,good,
-Subject_08lj++,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779621154700,1779621493705,339.005,1,s1.vhdr,339.005,1.0,good,
-Subject_08lj++,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779621493705,1779625195130,3701.425,1,s1.vhdr,3701.425,1.0,good,
-Subject_08lj++,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779625195130,1779625539222,344.092,1,s1.vhdr,344.092,1.0,good,
-Subject_08lj++,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779625539222,1779627358729,1819.507,3,s1.vhdr; s2.vhdr; s3.vhdr,1413.914,0.777086320635205,partial,
-Subject_08lj++,exercise,behavior_task,R4_post_intervention_behavior,4,1779627358729,1779627683562,324.833,0,,0,0.0,missing,
-Subject_08lj++,rest,behavior_task,R1_baseline_behavior,1,1779530017602,1779530362254,344.652,1,1.vhdr,302.326,0.8771920662001091,partial,1.vhdr[jingxi]
-Subject_08lj++,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779530362254,1779533980367,3618.113,1,1.vhdr,3618.113,1.0,good,1.vhdr[jingxi]
-Subject_08lj++,rest,behavior_task,R2_post_fatigue1_behavior,2,1779533980367,1779534325275,344.908,1,1.vhdr,344.908,1.0,good,1.vhdr[jingxi]
-Subject_08lj++,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779534325275,1779537975221,3649.946,1,1.vhdr,3649.946,1.0,good,1.vhdr[jingxi]
-Subject_08lj++,rest,behavior_task,R3_post_fatigue2_behavior,3,1779537975221,1779538318412,343.191,1,1.vhdr,343.191,1.0,good,1.vhdr[jingxi]
-Subject_08lj++,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779538318412,1779540134468,1816.056,1,1.vhdr,1423.416,0.7837952133634645,partial,1.vhdr[jingxi]
-Subject_08lj++,rest,behavior_task,R4_post_intervention_behavior,4,1779540134468,1779540501721,367.253,0,,0,0.0,missing,
-Subject_09hw,exercise,behavior_task,R1_baseline_behavior,1,1779703215940,1779703579052,363.112,1,s1.vhdr,363.112,1.0,good,
-Subject_09hw,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779703579052,1779707199450,3620.398,1,s1.vhdr,3620.398,1.0,good,
-Subject_09hw,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779707199450,1779707563120,363.67,1,s1.vhdr,363.67,1.0,good,
-Subject_09hw,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779707563120,1779711182160,3619.04,1,s1.vhdr,3619.04,1.0,good,
-Subject_09hw,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779711182160,1779711519249,337.089,1,s1.vhdr,337.089,1.0,good,
-Subject_09hw,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779711519249,1779713339541,1820.292,2,s1.vhdr; s2.vhdr,1692.922,0.9300277098399597,partial,s2.vhdr[jingxi; renzhi]
-Subject_09hw,exercise,behavior_task,R4_post_intervention_behavior,4,1779713339541,1779713675587,336.046,1,s2.vhdr,336.046,1.0,good,s2.vhdr[jingxi; renzhi]
-Subject_10lyr,exercise,behavior_task,R1_baseline_behavior,1,1779757137685,1779757464403,326.718,1,s.vhdr,326.718,1.0,good,
-Subject_10lyr,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779757464403,1779761089579,3625.176,1,s.vhdr,3625.176,1.0,good,
-Subject_10lyr,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779761089579,1779761420961,331.382,1,s.vhdr,331.382,1.0,good,
-Subject_10lyr,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779761420961,1779765032121,3611.16,1,s.vhdr,3611.16,1.0,good,
-Subject_10lyr,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779765032121,1779765347101,314.98,1,s.vhdr,314.98,1.0,good,
-Subject_10lyr,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779765347101,1779767154231,1807.13,3,s.vhdr; s1.vhdr; s2.vhdr,1700.553,0.941024165389319,partial,
-Subject_10lyr,exercise,behavior_task,R4_post_intervention_behavior,4,1779767154231,1779767477319,323.088,1,s3.vhdr,309.889,0.9591473530431337,good,
-Subject_11gzc+,exercise,behavior_task,R1_baseline_behavior,1,1779844210813,1779844557300,346.487,1,s1.vhdr,346.487,1.0,good,
-Subject_11gzc+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779844557300,1779848174669,3617.369,2,s1.vhdr; s2.vhdr,3519.433,0.9729261792203118,good,s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
-Subject_11gzc+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779848174669,1779848499599,324.93,1,s2.vhdr,324.93,1.0,good,s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
-Subject_11gzc+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779848499599,1779852142768,3643.169,1,s2.vhdr,3643.169,1.0,good,s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
-Subject_11gzc+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779852142768,1779852463574,320.806,1,s2.vhdr,320.806,1.0,good,s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
-Subject_11gzc+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779852463574,1779854272063,1808.489,1,s2.vhdr,1785.655,0.9873739901099757,good,s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
+Subject_08lj+,exercise,behavior_task,R1_baseline_behavior,1,1779617206902,1779617544078,337.176,2,physio_s_merged.vhdr; s1.vhdr,674.352,2.0,good,
+Subject_08lj+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779617544078,1779621154700,3610.622,2,physio_s_merged.vhdr; s1.vhdr,7221.244,2.0,good,
+Subject_08lj+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779621154700,1779621493705,339.005,2,physio_s_merged.vhdr; s1.vhdr,678.01,2.0,good,
+Subject_08lj+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779621493705,1779625195130,3701.425,2,physio_s_merged.vhdr; s1.vhdr,7402.85,2.0,good,
+Subject_08lj+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779625195130,1779625539222,344.092,2,physio_s_merged.vhdr; s1.vhdr,688.184,2.0,good,
+Subject_08lj+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779625539222,1779627358729,1819.507,4,physio_s_merged.vhdr; s1.vhdr; s2.vhdr; s3.vhdr,2800.962,1.5394071031328815,good,
+Subject_08lj+,exercise,behavior_task,R4_post_intervention_behavior,4,1779627358729,1779627683562,324.833,0,,0,0.0,missing,
+Subject_08lj+,rest,behavior_task,R1_baseline_behavior,1,1779530017602,1779530362254,344.652,1,1.vhdr,302.326,0.8771920662001091,partial,1.vhdr[jingxi]
+Subject_08lj+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1779530362254,1779533980367,3618.113,1,1.vhdr,3618.113,1.0,good,1.vhdr[jingxi]
+Subject_08lj+,rest,behavior_task,R2_post_fatigue1_behavior,2,1779533980367,1779534325275,344.908,1,1.vhdr,344.908,1.0,good,1.vhdr[jingxi]
+Subject_08lj+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1779534325275,1779537975221,3649.946,1,1.vhdr,3649.946,1.0,good,1.vhdr[jingxi]
+Subject_08lj+,rest,behavior_task,R3_post_fatigue2_behavior,3,1779537975221,1779538318412,343.191,1,1.vhdr,343.191,1.0,good,1.vhdr[jingxi]
+Subject_08lj+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779538318412,1779540134468,1816.056,1,1.vhdr,1423.416,0.7837952133634645,partial,1.vhdr[jingxi]
+Subject_08lj+,rest,behavior_task,R4_post_intervention_behavior,4,1779540134468,1779540501721,367.253,0,,0,0.0,missing,
+Subject_09hw-,exercise,behavior_task,R1_baseline_behavior,1,1779703215940,1779703579052,363.112,2,physio_s_merged.vhdr; s1.vhdr,726.224,2.0,good,physio_s_merged.vhdr[jingxi; renzhi]
+Subject_09hw-,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779703579052,1779707199450,3620.398,2,physio_s_merged.vhdr; s1.vhdr,7240.796,2.0,good,physio_s_merged.vhdr[jingxi; renzhi]
+Subject_09hw-,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779707199450,1779707563120,363.67,2,physio_s_merged.vhdr; s1.vhdr,727.34,2.0,good,physio_s_merged.vhdr[jingxi; renzhi]
+Subject_09hw-,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779707563120,1779711182160,3619.04,2,physio_s_merged.vhdr; s1.vhdr,7238.08,2.0,good,physio_s_merged.vhdr[jingxi; renzhi]
+Subject_09hw-,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779711182160,1779711519249,337.089,2,physio_s_merged.vhdr; s1.vhdr,674.178,2.0,good,physio_s_merged.vhdr[jingxi; renzhi]
+Subject_09hw-,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779711519249,1779713339541,1820.292,3,physio_s_merged.vhdr; s1.vhdr; s2.vhdr,3513.214,1.9300277098399599,good,physio_s_merged.vhdr[jingxi; renzhi] | s2.vhdr[jingxi; renzhi]
+Subject_09hw-,exercise,behavior_task,R4_post_intervention_behavior,4,1779713339541,1779713675587,336.046,2,physio_s_merged.vhdr; s2.vhdr,514.8199999999999,1.5319926438642326,good,physio_s_merged.vhdr[jingxi; renzhi] | s2.vhdr[jingxi; renzhi]
+Subject_10lyr+,exercise,behavior_task,R1_baseline_behavior,1,1779757137685,1779757464403,326.718,2,physio_s_merged.vhdr; s.vhdr,653.436,2.0,good,
+Subject_10lyr+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779757464403,1779761089579,3625.176,2,physio_s_merged.vhdr; s.vhdr,7250.352,2.0,good,
+Subject_10lyr+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779761089579,1779761420961,331.382,2,physio_s_merged.vhdr; s.vhdr,662.764,2.0,good,
+Subject_10lyr+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779761420961,1779765032121,3611.16,2,physio_s_merged.vhdr; s.vhdr,7222.32,2.0,good,
+Subject_10lyr+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779765032121,1779765347101,314.98,2,physio_s_merged.vhdr; s.vhdr,629.96,2.0,good,
+Subject_10lyr+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779765347101,1779767154231,1807.13,4,physio_s_merged.vhdr; s.vhdr; s1.vhdr; s2.vhdr,3507.683,1.9410241653893188,good,
+Subject_10lyr+,exercise,behavior_task,R4_post_intervention_behavior,4,1779767154231,1779767477319,323.088,2,physio_s_merged.vhdr; s3.vhdr,530.092,1.640704699648393,good,
+Subject_10lyr+,rest,behavior_task,R1_baseline_behavior,1,1780188306441,1780188617076,310.635,1,1.vhdr,256.493,0.8257054098862009,partial,
+Subject_10lyr+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1780188617076,1780192233325,3616.249,1,1.vhdr,3616.249,1.0,good,
+Subject_10lyr+,rest,behavior_task,R2_post_fatigue1_behavior,2,1780192233325,1780192535514,302.189,1,1.vhdr,302.189,1.0,good,
+Subject_10lyr+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1780192535514,1780196145978,3610.464,1,1.vhdr,3610.464,1.0,good,
+Subject_10lyr+,rest,behavior_task,R3_post_fatigue2_behavior,3,1780196145978,1780196476406,330.428,1,1.vhdr,330.428,1.0,good,
+Subject_10lyr+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1780196476406,1780198287193,1810.787,1,1.vhdr,1810.787,1.0,good,
+Subject_10lyr+,rest,behavior_task,R4_post_intervention_behavior,4,1780198287193,1780198607958,320.765,1,1.vhdr,320.765,1.0,good,
+Subject_11gzc+,exercise,behavior_task,R1_baseline_behavior,1,1779844210813,1779844557300,346.487,2,physio_s_merged.vhdr; s1.vhdr,692.974,2.0,good,physio_s_merged.vhdr[yundong; jingzuo; yundongjingxi; cog]
+Subject_11gzc+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779844557300,1779848174669,3617.369,3,physio_s_merged.vhdr; s1.vhdr; s2.vhdr,7136.802,1.9729261792203117,good,physio_s_merged.vhdr[yundong; jingzuo; yundongjingxi; cog] | s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
+Subject_11gzc+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779848174669,1779848499599,324.93,2,physio_s_merged.vhdr; s2.vhdr,649.86,2.0,good,physio_s_merged.vhdr[yundong; jingzuo; yundongjingxi; cog] | s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
+Subject_11gzc+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779848499599,1779852142768,3643.169,2,physio_s_merged.vhdr; s2.vhdr,7286.338,2.0,good,physio_s_merged.vhdr[yundong; jingzuo; yundongjingxi; cog] | s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
+Subject_11gzc+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779852142768,1779852463574,320.806,2,physio_s_merged.vhdr; s2.vhdr,641.612,2.0,good,physio_s_merged.vhdr[yundong; jingzuo; yundongjingxi; cog] | s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
+Subject_11gzc+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779852463574,1779854272063,1808.489,2,physio_s_merged.vhdr; s2.vhdr,3473.374,1.920594485230488,good,physio_s_merged.vhdr[yundong; jingzuo; yundongjingxi; cog] | s2.vhdr[yundong; jingzuo; yundongjingxi; cog]
 Subject_11gzc+,exercise,behavior_task,R4_post_intervention_behavior,4,1779854272063,1779854576453,304.39,0,,0,0.0,missing,
-Subject_11gzc+,rest,behavior_task,R1_baseline_behavior,1,1780016820142,1780017121953,301.811,1,1.vhdr,249.484,0.8266232841082665,partial,
-Subject_11gzc+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1780017121953,1780020764611,3642.658,2,1.vhdr; 2.vhdr,2647.495,0.7268030652342328,partial,
-Subject_11gzc+,rest,behavior_task,R2_post_fatigue1_behavior,2,1780020764611,1780021078433,313.822,1,2.vhdr,313.822,1.0,good,
-Subject_11gzc+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1780021078433,1780024693929,3615.496,1,2.vhdr,3615.496,1.0,good,
-Subject_11gzc+,rest,behavior_task,R3_post_fatigue2_behavior,3,1780024693929,1780025001885,307.956,1,2.vhdr,307.956,1.0,good,
-Subject_11gzc+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1780025001885,1780026811904,1810.019,1,2.vhdr,1810.019,1.0,good,
+Subject_11gzc+,rest,behavior_task,R1_baseline_behavior,1,1780016820142,1780017121953,301.811,2,1.vhdr; physio_merged.vhdr,498.968,1.653246568216533,good,
+Subject_11gzc+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1780017121953,1780020764611,3642.658,3,1.vhdr; 2.vhdr; physio_merged.vhdr,6290.153,1.726803065234233,good,
+Subject_11gzc+,rest,behavior_task,R2_post_fatigue1_behavior,2,1780020764611,1780021078433,313.822,2,2.vhdr; physio_merged.vhdr,627.644,2.0,good,
+Subject_11gzc+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1780021078433,1780024693929,3615.496,2,2.vhdr; physio_merged.vhdr,7230.992,2.0,good,
+Subject_11gzc+,rest,behavior_task,R3_post_fatigue2_behavior,3,1780024693929,1780025001885,307.956,2,2.vhdr; physio_merged.vhdr,615.912,2.0,good,
+Subject_11gzc+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1780025001885,1780026811904,1810.019,2,2.vhdr; physio_merged.vhdr,2944.8230000000003,1.6269569545955045,good,
 Subject_11gzc+,rest,behavior_task,R4_post_intervention_behavior,4,1780026811904,1780027121886,309.982,1,2.vhdr,309.982,1.0,good,
 Subject_12wgl+,exercise,behavior_task,R1_baseline_behavior,1,1779789236305,1779789549602,313.297,1,s1.vhdr,281.857,0.899647937899182,partial,s1.vhdr[cog; s1; xiuxi]
 Subject_12wgl+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779789549602,1779793178201,3628.599,1,s1.vhdr,3628.599,1.0,good,s1.vhdr[cog; s1; xiuxi]
@@ -125,24 +139,94 @@ Subject_12wgl+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1780052
 Subject_12wgl+,rest,behavior_task,R3_post_fatigue2_behavior,3,1780055903226,1780056205761,302.535,1,s.vhdr,302.535,1.0,good,s.vhdr[intervention]
 Subject_12wgl+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1780056205761,1780058024792,1819.031,1,s.vhdr,1819.031,1.0,good,s.vhdr[intervention]
 Subject_12wgl+,rest,behavior_task,R4_post_intervention_behavior,4,1780058024792,1780058334479,309.687,1,s.vhdr,309.687,1.0,good,s.vhdr[intervention]
-Subject_13xzh,exercise,behavior_task,R1_baseline_behavior,1,1779929651721,1779930021223,369.502,1,s1.vhdr,341.352,0.9238163798842766,partial,s1.vhdr[intervention; posttest]
-Subject_13xzh,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779930021223,1779933643867,3622.644,1,s1.vhdr,3622.644,1.0,good,s1.vhdr[intervention; posttest]
-Subject_13xzh,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779933643867,1779933980226,336.359,1,s1.vhdr,336.359,1.0,good,s1.vhdr[intervention; posttest]
-Subject_13xzh,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779933980226,1779937596561,3616.335,1,s1.vhdr,3616.335,1.0,good,s1.vhdr[intervention; posttest]
-Subject_13xzh,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779937596561,1779937932784,336.223,1,s1.vhdr,336.223,1.0,good,s1.vhdr[intervention; posttest]
-Subject_13xzh,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779937932784,1779939756376,1823.592,1,s1.vhdr,1823.592,1.0,good,s1.vhdr[intervention; posttest]
-Subject_13xzh,exercise,behavior_task,R4_post_intervention_behavior,4,1779939756376,1779940098792,342.416,1,s1.vhdr,342.416,1.0,good,s1.vhdr[intervention; posttest]
-Subject_14yyw,exercise,behavior_task,R1_baseline_behavior,1,1779962836914,1779963198212,361.298,1,s.vhdr,361.298,1.0,good,s.vhdr[intervention]
-Subject_14yyw,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779963198212,1779966824968,3626.756,1,s.vhdr,3626.756,1.0,good,s.vhdr[intervention]
-Subject_14yyw,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779966824968,1779967172462,347.494,1,s.vhdr,347.494,1.0,good,s.vhdr[intervention]
-Subject_14yyw,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779967172462,1779970817078,3644.616,1,s.vhdr,3644.616,1.0,good,s.vhdr[intervention]
-Subject_14yyw,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779970817078,1779971155089,338.011,1,s.vhdr,338.011,1.0,good,s.vhdr[intervention]
-Subject_14yyw,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779971155089,1779972971237,1816.148,2,s.vhdr; s1.vhdr,1698.089,0.9349948352226801,partial,s.vhdr[intervention]
-Subject_14yyw,exercise,behavior_task,R4_post_intervention_behavior,4,1779972971237,1779973305298,334.061,1,s1.vhdr,230.61,0.6903230248367814,partial,
-Subject_15tsc,exercise,behavior_task,R1_baseline_behavior,1,1780102722518,1780103080805,358.287,1,s1.vhdr,358.287,1.0,good,s1.vhdr[task1; intervention]
-Subject_15tsc,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1780103080805,1780106704125,3623.32,1,s1.vhdr,3623.32,1.0,good,s1.vhdr[task1; intervention]
-Subject_15tsc,exercise,behavior_task,R2_post_fatigue1_behavior,2,1780106704125,1780107032105,327.98,1,s1.vhdr,327.98,1.0,good,s1.vhdr[task1; intervention]
-Subject_15tsc,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1780107032105,1780110651129,3619.024,1,s1.vhdr,3619.024,1.0,good,s1.vhdr[task1; intervention]
-Subject_15tsc,exercise,behavior_task,R3_post_fatigue2_behavior,3,1780110651129,1780110979137,328.008,1,s1.vhdr,328.008,1.0,good,s1.vhdr[task1; intervention]
-Subject_15tsc,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1780110979137,1780112794535,1815.398,2,s1.vhdr; S2.vhdr,1773.528,0.9769361869959095,good,s1.vhdr[task1; intervention]
-Subject_15tsc,exercise,behavior_task,R4_post_intervention_behavior,4,1780112794535,1780113129241,334.706,1,S2.vhdr,334.706,1.0,good,
+Subject_13xzh-,exercise,behavior_task,R1_baseline_behavior,1,1779929651721,1779930021223,369.502,1,s1.vhdr,341.352,0.9238163798842766,partial,s1.vhdr[intervention; posttest]
+Subject_13xzh-,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779930021223,1779933643867,3622.644,1,s1.vhdr,3622.644,1.0,good,s1.vhdr[intervention; posttest]
+Subject_13xzh-,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779933643867,1779933980226,336.359,1,s1.vhdr,336.359,1.0,good,s1.vhdr[intervention; posttest]
+Subject_13xzh-,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779933980226,1779937596561,3616.335,1,s1.vhdr,3616.335,1.0,good,s1.vhdr[intervention; posttest]
+Subject_13xzh-,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779937596561,1779937932784,336.223,1,s1.vhdr,336.223,1.0,good,s1.vhdr[intervention; posttest]
+Subject_13xzh-,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779937932784,1779939756376,1823.592,1,s1.vhdr,1823.592,1.0,good,s1.vhdr[intervention; posttest]
+Subject_13xzh-,exercise,behavior_task,R4_post_intervention_behavior,4,1779939756376,1779940098792,342.416,1,s1.vhdr,342.416,1.0,good,s1.vhdr[intervention; posttest]
+Subject_14yyw,exercise,behavior_task,R1_baseline_behavior,1,1779962836914,1779963198212,361.298,2,physio_s_merged.vhdr; s.vhdr,722.596,2.0,good,physio_s_merged.vhdr[intervention] | s.vhdr[intervention]
+Subject_14yyw,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1779963198212,1779966824968,3626.756,2,physio_s_merged.vhdr; s.vhdr,7253.512,2.0,good,physio_s_merged.vhdr[intervention] | s.vhdr[intervention]
+Subject_14yyw,exercise,behavior_task,R2_post_fatigue1_behavior,2,1779966824968,1779967172462,347.494,2,physio_s_merged.vhdr; s.vhdr,694.988,2.0,good,physio_s_merged.vhdr[intervention] | s.vhdr[intervention]
+Subject_14yyw,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1779967172462,1779970817078,3644.616,2,physio_s_merged.vhdr; s.vhdr,7289.232,2.0,good,physio_s_merged.vhdr[intervention] | s.vhdr[intervention]
+Subject_14yyw,exercise,behavior_task,R3_post_fatigue2_behavior,3,1779970817078,1779971155089,338.011,2,physio_s_merged.vhdr; s.vhdr,676.022,2.0,good,physio_s_merged.vhdr[intervention] | s.vhdr[intervention]
+Subject_14yyw,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1779971155089,1779972971237,1816.148,3,physio_s_merged.vhdr; s.vhdr; s1.vhdr,3514.237,1.9349948352226802,good,physio_s_merged.vhdr[intervention] | s.vhdr[intervention]
+Subject_14yyw,exercise,behavior_task,R4_post_intervention_behavior,4,1779972971237,1779973305298,334.061,2,physio_s_merged.vhdr; s1.vhdr,343.161,1.0272405339144648,good,physio_s_merged.vhdr[intervention]
+Subject_14yyw,rest,behavior_task,R1_baseline_behavior,1,1781571228761,1781571560511,331.75,1,1.vhdr,288.559,0.8698085908063301,partial,
+Subject_14yyw,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1781571560511,1781575186175,3625.664,1,1.vhdr,3625.664,1.0,good,
+Subject_14yyw,rest,behavior_task,R2_post_fatigue1_behavior,2,1781575186175,1781575522292,336.117,1,1.vhdr,336.117,1.0,good,
+Subject_14yyw,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1781575522292,1781579140237,3617.945,1,1.vhdr,3617.945,1.0,good,
+Subject_14yyw,rest,behavior_task,R3_post_fatigue2_behavior,3,1781579140237,1781579477970,337.733,1,1.vhdr,337.733,1.0,good,
+Subject_14yyw,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781579477970,1781581318388,1840.418,1,1.vhdr,1840.418,1.0,good,
+Subject_14yyw,rest,behavior_task,R4_post_intervention_behavior,4,1781581318388,1781581664666,346.278,1,1.vhdr,346.278,1.0,good,
+Subject_15tsc+,exercise,behavior_task,R1_baseline_behavior,1,1780102722518,1780103080805,358.287,2,physio_s_merged.vhdr; s1.vhdr,716.574,2.0,good,physio_s_merged.vhdr[task1; intervention] | s1.vhdr[task1; intervention]
+Subject_15tsc+,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1780103080805,1780106704125,3623.32,2,physio_s_merged.vhdr; s1.vhdr,7246.64,2.0,good,physio_s_merged.vhdr[task1; intervention] | s1.vhdr[task1; intervention]
+Subject_15tsc+,exercise,behavior_task,R2_post_fatigue1_behavior,2,1780106704125,1780107032105,327.98,2,physio_s_merged.vhdr; s1.vhdr,655.96,2.0,good,physio_s_merged.vhdr[task1; intervention] | s1.vhdr[task1; intervention]
+Subject_15tsc+,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1780107032105,1780110651129,3619.024,2,physio_s_merged.vhdr; s1.vhdr,7238.048,2.0,good,physio_s_merged.vhdr[task1; intervention] | s1.vhdr[task1; intervention]
+Subject_15tsc+,exercise,behavior_task,R3_post_fatigue2_behavior,3,1780110651129,1780110979137,328.008,2,physio_s_merged.vhdr; s1.vhdr,656.016,2.0,good,physio_s_merged.vhdr[task1; intervention] | s1.vhdr[task1; intervention]
+Subject_15tsc+,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1780110979137,1780112794535,1815.398,3,physio_s_merged.vhdr; s1.vhdr; S2.vhdr,3588.9260000000004,1.9769361869959097,good,physio_s_merged.vhdr[task1; intervention] | s1.vhdr[task1; intervention]
+Subject_15tsc+,exercise,behavior_task,R4_post_intervention_behavior,4,1780112794535,1780113129241,334.706,2,physio_s_merged.vhdr; S2.vhdr,593.03,1.7717937533238124,good,physio_s_merged.vhdr[task1; intervention]
+Subject_15tsc+,rest,behavior_task,R1_baseline_behavior,1,1781504489737,1781504842258,352.521,1,1.vhdr,199.058,0.5646699061899858,partial,
+Subject_15tsc+,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1781504842258,1781508468807,3626.549,1,1.vhdr,3626.549,1.0,good,
+Subject_15tsc+,rest,behavior_task,R2_post_fatigue1_behavior,2,1781508468807,1781508808960,340.153,1,1.vhdr,340.153,1.0,good,
+Subject_15tsc+,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1781508808960,1781512432997,3624.037,1,1.vhdr,3624.037,1.0,good,
+Subject_15tsc+,rest,behavior_task,R3_post_fatigue2_behavior,3,1781512432997,1781512757558,324.561,1,1.vhdr,324.561,1.0,good,
+Subject_15tsc+,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781512757558,1781514567900,1810.342,1,1.vhdr,1810.342,1.0,good,
+Subject_15tsc+,rest,behavior_task,R4_post_intervention_behavior,4,1781514567900,1781514896026,328.126,1,1.vhdr,328.126,1.0,good,
+Subject_16wya,exercise,behavior_task,R1_baseline_behavior,1,1781591118052,1781591452944,334.892,0,,0,0.0,missing,
+Subject_16wya,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1781591452944,1781595014531,3561.587,0,,0,0.0,missing,
+Subject_16wya,exercise,behavior_task,R2_post_fatigue1_behavior,2,1781595014531,1781595323966,309.435,0,,0,0.0,missing,
+Subject_16wya,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1781595323966,1781597798048,2474.082,0,,0,0.0,missing,
+Subject_16wya,exercise,behavior_task,R3_post_fatigue2_behavior,3,1781597798048,1781598123623,325.575,0,,0,0.0,missing,
+Subject_16wya,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781598123623,1781599933441,1809.818,0,,0,0.0,missing,
+Subject_16wya,exercise,behavior_task,R4_post_intervention_behavior,4,1781599933441,1781600243282,309.841,0,,0,0.0,missing,
+Subject_17zjz,exercise,behavior_task,R1_baseline_behavior,1,1781657757215,1781658094859,337.644,1,s.vhdr,245.231,0.7263004821646467,partial,
+Subject_17zjz,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1781658094859,1781661715221,3620.362,1,s.vhdr,3620.362,1.0,good,
+Subject_17zjz,exercise,behavior_task,R2_post_fatigue1_behavior,2,1781661715221,1781662017829,302.608,1,s.vhdr,302.608,1.0,good,
+Subject_17zjz,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1781662017829,1781665630866,3613.037,1,s.vhdr,3613.037,1.0,good,
+Subject_17zjz,exercise,behavior_task,R3_post_fatigue2_behavior,3,1781665630866,1781665944357,313.491,1,s.vhdr,313.491,1.0,good,
+Subject_17zjz,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781665944357,1781667762066,1817.709,1,s.vhdr,1817.709,1.0,good,
+Subject_17zjz,exercise,behavior_task,R4_post_intervention_behavior,4,1781667762066,1781668074623,312.557,1,s.vhdr,240.902,0.7707458159631683,partial,
+Subject_17zjz,rest,behavior_task,R1_baseline_behavior,1,1781848645100,1781848966908,321.808,1,1.vhdr,255.858,0.7950641376224333,partial,
+Subject_17zjz,rest,between_rounds,R1_end_to_R2_start_control_window,1_2,1781848966908,1781852581098,3614.19,1,1.vhdr,3614.19,1.0,good,
+Subject_17zjz,rest,behavior_task,R2_post_fatigue1_behavior,2,1781852581098,1781852870498,289.4,1,1.vhdr,289.4,1.0,good,
+Subject_17zjz,rest,between_rounds,R2_end_to_R3_start_control_window,2_3,1781852870498,1781856482224,3611.726,1,1.vhdr,3611.726,1.0,good,
+Subject_17zjz,rest,behavior_task,R3_post_fatigue2_behavior,3,1781856482224,1781856804678,322.454,1,1.vhdr,322.454,1.0,good,
+Subject_17zjz,rest,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781856804678,1781858034783,1230.105,1,1.vhdr,1230.105,1.0,good,
+Subject_17zjz,rest,behavior_task,R4_post_intervention_behavior,4,1781858034783,1781858339660,304.877,1,1.vhdr,9.127,0.02993666298212066,limited,
+Subject_18csy,exercise,behavior_task,R1_baseline_behavior,1,1781675335909,1781675678926,343.017,2,physio_s_merged.vhdr; s.vhdr,504.228,1.469979622001242,good,
+Subject_18csy,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1781675678926,1781679302011,3623.085,3,physio_s_merged.vhdr; s.vhdr; s2.vhdr,7175.728,1.9805574531097117,good,
+Subject_18csy,exercise,behavior_task,R2_post_fatigue1_behavior,2,1781679302011,1781679635363,333.352,2,physio_s_merged.vhdr; s2.vhdr,666.704,2.0,good,
+Subject_18csy,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1781679635363,1781683256065,3620.702,2,physio_s_merged.vhdr; s2.vhdr,7241.404,2.0,good,
+Subject_18csy,exercise,behavior_task,R3_post_fatigue2_behavior,3,1781683256065,1781683594863,338.798,2,physio_s_merged.vhdr; s2.vhdr,677.596,2.0,good,
+Subject_18csy,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781683594863,1781685406320,1811.457,2,physio_s_merged.vhdr; s2.vhdr,3622.914,2.0,good,
+Subject_18csy,exercise,behavior_task,R4_post_intervention_behavior,4,1781685406320,1781685719129,312.809,2,physio_s_merged.vhdr; s2.vhdr,286.306,0.9152741768938872,partial,
+Subject_19lyx,exercise,behavior_task,R1_baseline_behavior,1,1781691568402,1781691954726,386.324,1,s.vhdr,386.324,1.0,good,
+Subject_19lyx,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1781691954726,1781695611802,3657.076,1,s.vhdr,3657.076,1.0,good,
+Subject_19lyx,exercise,behavior_task,R2_post_fatigue1_behavior,2,1781695611802,1781695939210,327.408,1,s.vhdr,327.408,1.0,good,
+Subject_19lyx,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1781695939210,1781699562088,3622.878,1,s.vhdr,3622.878,1.0,good,
+Subject_19lyx,exercise,behavior_task,R3_post_fatigue2_behavior,3,1781699562088,1781699889108,327.02,1,s.vhdr,327.02,1.0,good,
+Subject_19lyx,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781699889108,1781701701542,1812.434,1,s.vhdr,1812.434,1.0,good,
+Subject_19lyx,exercise,behavior_task,R4_post_intervention_behavior,4,1781701701542,1781702018015,316.473,1,s.vhdr,316.473,1.0,good,
+Subject_20lyq,exercise,behavior_task,R1_baseline_behavior,1,1781777755721,1781778077708,321.987,1,s.vhdr,321.987,1.0,good,
+Subject_20lyq,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1781778077708,1781781698054,3620.346,1,s.vhdr,3620.346,1.0,good,
+Subject_20lyq,exercise,behavior_task,R2_post_fatigue1_behavior,2,1781781698054,1781781999603,301.549,1,s.vhdr,301.549,1.0,good,
+Subject_20lyq,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1781781999603,1781785625916,3626.313,1,s.vhdr,3626.313,1.0,good,
+Subject_20lyq,exercise,behavior_task,R3_post_fatigue2_behavior,3,1781785625916,1781785939472,313.556,1,s.vhdr,313.556,1.0,good,
+Subject_20lyq,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781785939472,1781787747771,1808.299,1,s.vhdr,1781.508,0.9851844191696174,good,
+Subject_20lyq,exercise,behavior_task,R4_post_intervention_behavior,4,1781787747771,1781788055553,307.782,0,,0,0.0,missing,
+Subject_21qjy,exercise,behavior_task,R1_baseline_behavior,1,1781830370953,1781830719257,348.304,1,s.vhdr,333.461,0.9573849281087786,good,
+Subject_21qjy,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1781830719257,1781834339685,3620.428,1,s.vhdr,3620.428,1.0,good,
+Subject_21qjy,exercise,behavior_task,R2_post_fatigue1_behavior,2,1781834339685,1781834675180,335.495,1,s.vhdr,335.495,1.0,good,
+Subject_21qjy,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1781834675180,1781838270346,3595.166,1,s.vhdr,3595.166,1.0,good,
+Subject_21qjy,exercise,behavior_task,R3_post_fatigue2_behavior,3,1781838270346,1781838601410,331.064,1,s.vhdr,331.064,1.0,good,
+Subject_21qjy,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781838601410,1781840208369,1606.959,1,s.vhdr,1606.959,1.0,good,
+Subject_21qjy,exercise,behavior_task,R4_post_intervention_behavior,4,1781840208369,1781840543216,334.847,1,s.vhdr,334.847,1.0,good,
+Subject_22tzl,exercise,behavior_task,R1_baseline_behavior,1,1781864477372,1781864807360,329.988,1,s.vhdr,326.894,0.9906239014752052,good,
+Subject_22tzl,exercise,between_rounds,R1_end_to_R2_start_control_window,1_2,1781864807360,1781868426106,3618.746,1,s.vhdr,3618.746,1.0,good,
+Subject_22tzl,exercise,behavior_task,R2_post_fatigue1_behavior,2,1781868426106,1781868753390,327.284,1,s.vhdr,327.284,1.0,good,
+Subject_22tzl,exercise,between_rounds,R2_end_to_R3_start_control_window,2_3,1781868753390,1781872376991,3623.601,1,s.vhdr,3623.601,1.0,good,
+Subject_22tzl,exercise,behavior_task,R3_post_fatigue2_behavior,3,1781872376991,1781872702306,325.315,1,s.vhdr,325.315,1.0,good,
+Subject_22tzl,exercise,between_rounds,R3_end_to_R4_start_intervention_window,3_4,1781872702306,1781874511774,1809.468,1,s.vhdr,1809.468,1.0,good,
+Subject_22tzl,exercise,behavior_task,R4_post_intervention_behavior,4,1781874511774,1781874837443,325.669,1,s.vhdr,325.669,1.0,good,

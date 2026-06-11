@@ -26,3 +26,6 @@ Test_*/
 
 # Keep generated analysis outputs tracked by default for now.
 # We can narrow this later if the repository becomes too large.
+
+# Synthetic demo subjects are generated locally and must not enter formal data tracking.
+Synthetic_Subject_*/

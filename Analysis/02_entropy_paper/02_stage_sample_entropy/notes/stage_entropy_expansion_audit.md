@@ -14,45 +14,53 @@
 
 ## 各阶段可用数量
 
-- exercise / R1：11 个 subject-condition 可用
-- rest / R1：9 个 subject-condition 可用
-- exercise / R2：11 个 subject-condition 可用
-- rest / R2：10 个 subject-condition 可用
-- exercise / R3：11 个 subject-condition 可用
-- rest / R3：10 个 subject-condition 可用
-- exercise / R4：5 个 subject-condition 可用
-- rest / R4：5 个 subject-condition 可用
+- exercise / R1：17 个 subject-condition 可用
+- rest / R1：11 个 subject-condition 可用
+- exercise / R2：18 个 subject-condition 可用
+- rest / R2：14 个 subject-condition 可用
+- exercise / R3：18 个 subject-condition 可用
+- rest / R3：14 个 subject-condition 可用
+- exercise / R4：11 个 subject-condition 可用
+- rest / R4：8 个 subject-condition 可用
 
 ## R1-R3 疲劳链条完整的 subject-condition
 
-共 `20` 个 subject-condition 具备 R1/R2/R3 完整分析条件。
+共 `28` 个 subject-condition 具备 R1/R2/R3 完整分析条件。
 
-- Subject_01gtz / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=1.000，PVT R3-R1=-16.000 ms
-- Subject_02zbh / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=17.500 ms
+- Subject_01gtz- / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=1.000，PVT R3-R1=-16.000 ms
+- Subject_02zbh+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=4.000，PVT R3-R1=16.500 ms
+- Subject_02zbh+ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=17.500 ms
 - Subject_03ysn+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=35.000 ms
 - Subject_04fy+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=1.000，PVT R3-R1=-5.500 ms
-- Subject_04fy+ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=0.000，PVT R3-R1=-4.000 ms
-- Subject_05hjz / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=-8.000 ms
-- Subject_06kzk / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=0.000，PVT R3-R1=15.000 ms
+- Subject_04fy+ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=1.000，PVT R3-R1=-4.000 ms
+- Subject_05hjz- / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=-8.000 ms
+- Subject_06kzk- / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=0.000，PVT R3-R1=15.000 ms
 - Subject_07qkz+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=15.500 ms
 - Subject_07qkz+ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=42.000 ms
-- Subject_08lj++ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=15.500 ms
-- Subject_08lj++ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=-11.000 ms
-- Subject_09hw / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=1.000，PVT R3-R1=-13.000 ms
-- Subject_10lyr / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=19.000 ms
+- Subject_08lj+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=15.500 ms
+- Subject_08lj+ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=-11.000 ms
+- Subject_09hw- / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=1.000，PVT R3-R1=-13.000 ms
+- Subject_10lyr+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=19.000 ms
+- Subject_10lyr+ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=33.500 ms
 - Subject_11gzc+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=81.000 ms
 - Subject_11gzc+ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=45.000 ms
 - Subject_12wgl+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=61.500 ms
 - Subject_12wgl+ / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=5.000，PVT R3-R1=16.000 ms
-- Subject_13xzh / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=-3.000 ms
+- Subject_13xzh- / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=-3.000 ms
 - Subject_14yyw / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=4.000，PVT R3-R1=35.000 ms
-- Subject_15tsc / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=-12.500 ms
+- Subject_14yyw / rest：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=8.500 ms
+- Subject_15tsc+ / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=-12.500 ms
+- Subject_18csy / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=15.000 ms
+- Subject_19lyx / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=2.000，PVT R3-R1=9.000 ms
+- Subject_20lyq / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=4.000，PVT R3-R1=-1.000 ms
+- Subject_21qjy / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=17.500 ms
+- Subject_22tzl / exercise：计划 R1-R3 epoch 9 个；S-P R3-R1=3.000，PVT R3-R1=43.000 ms
 
 ## 配对条件可用性
 
-同时具备 rest 和 exercise 的 R1-R3 完整链条被试数：`5`。
+同时具备 rest 和 exercise 的 R1-R3 完整链条被试数：`8`。
 
-配对被试：Subject_04fy+, Subject_07qkz+, Subject_08lj++, Subject_11gzc+, Subject_12wgl+。
+配对被试：Subject_02zbh+, Subject_04fy+, Subject_07qkz+, Subject_08lj+, Subject_10lyr+, Subject_11gzc+, Subject_12wgl+, Subject_14yyw。
 
 ## 下一步授权点
 

@@ -1,0 +1,37 @@
+﻿sample_scope,condition,stage,stage_order,stage_label,metric,source_column,expected_fatigue_direction,n,mean,sd,median,ci95_low,ci95_high
+formal_eeg_sample,all,baseline,1,R1_baseline,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,28,808.6785714285714,185.73364113626658,777.0,736.6585839061905,880.6985589509524
+formal_eeg_sample,all,fatigue_1,2,R2_fatigue1,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,28,750.4107142857143,131.44940257189432,753.0,699.4399570489752,801.3814715224535
+formal_eeg_sample,all,fatigue_2,3,R3_fatigue2,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,28,710.0357142857143,116.90213765521906,697.75,664.7057975094013,755.3656310620273
+formal_eeg_sample,all,baseline,1,R1_baseline,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,28,262.55357142857144,20.51843763712976,258.25,254.59735190062568,270.50979095651724
+formal_eeg_sample,all,fatigue_1,2,R2_fatigue1,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,28,268.625,22.801325903617162,270.25,259.78356881378073,277.46643118621927
+formal_eeg_sample,all,fatigue_2,3,R3_fatigue2,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,28,279.23214285714283,29.125679818121416,284.0,267.93838323314986,290.5259024811358
+formal_eeg_sample,all,baseline,1,R1_baseline,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,28,1.75,0.5853140973807077,2.0,1.523038886589721,1.976961113410279
+formal_eeg_sample,all,fatigue_1,2,R2_fatigue1,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,28,2.857142857142857,0.8908708063747479,3.0,2.5116992209407845,3.20258649334493
+formal_eeg_sample,all,fatigue_2,3,R3_fatigue2,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,28,4.214285714285714,1.3153549825650603,4.0,3.7042442977049905,4.724327130866438
+formal_eeg_sample,all,baseline,1,R1_baseline,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,28,934.5535714285714,120.27378792092048,954.75,887.9162651638486,981.1908776932943
+formal_eeg_sample,all,fatigue_1,2,R2_fatigue1,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,28,902.9642857142857,120.1242357336021,868.75,856.3849697339223,949.543601694649
+formal_eeg_sample,all,fatigue_2,3,R3_fatigue2,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,28,904.8928571428571,115.70583367786581,911.5,860.0268186224964,949.7588956632178
+formal_eeg_sample,exercise,baseline,1,R1_baseline,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,17,855.0294117647059,209.35574318819715,776.5,747.3886211311703,962.6702023982414
+formal_eeg_sample,exercise,fatigue_1,2,R2_fatigue1,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,17,764.5,143.1135912483507,753.0,690.9177811519164,838.0822188480836
+formal_eeg_sample,exercise,fatigue_2,3,R3_fatigue2,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,17,716.0,97.3872745793823,694.0,665.928083778688,766.071916221312
+formal_eeg_sample,exercise,baseline,1,R1_baseline,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,17,261.1764705882353,20.503003725422914,255.0,250.63479880145783,271.71814237501275
+formal_eeg_sample,exercise,fatigue_1,2,R2_fatigue1,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,17,267.55882352941177,20.34689960483935,266.0,257.0974130753538,278.0202339834697
+formal_eeg_sample,exercise,fatigue_2,3,R3_fatigue2,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,17,280.5,29.88728826775691,286.5,265.1333743223763,295.8666256776237
+formal_eeg_sample,exercise,baseline,1,R1_baseline,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,17,1.7647058823529411,0.6642111641550715,2.0,1.4232000140711116,2.1062117506347704
+formal_eeg_sample,exercise,fatigue_1,2,R2_fatigue1,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,17,3.0588235294117645,0.7475450015964021,3.0,2.674471355544481,3.443175703279048
+formal_eeg_sample,exercise,fatigue_2,3,R3_fatigue2,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,17,4.352941176470588,1.1147408034263075,4.0,3.779794342259282,4.926088010681894
+formal_eeg_sample,exercise,baseline,1,R1_baseline,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,17,939.9117647058823,89.49759691154381,957.5,893.896346429537,985.9271829822277
+formal_eeg_sample,exercise,fatigue_1,2,R2_fatigue1,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,17,904.5882352941177,120.58817252509127,868.0,842.587518074788,966.5889525134473
+formal_eeg_sample,exercise,fatigue_2,3,R3_fatigue2,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,17,908.0294117647059,114.86805890186513,898.0,848.9697055897411,967.0891179396706
+formal_eeg_sample,rest,baseline,1,R1_baseline,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,11,737.0454545454545,117.12140166200508,777.5,658.362226282471,815.728682808438
+formal_eeg_sample,rest,fatigue_1,2,R2_fatigue1,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,11,728.6363636363636,114.12166553925923,757.0,651.9683855217338,805.3043417509934
+formal_eeg_sample,rest,fatigue_2,3,R3_fatigue2,1-back median RT (ms),nback_rt_median_ms,increase_supports_fatigue,11,700.8181818181819,146.8663121221597,749.5,602.1520508048329,799.4843128315308
+formal_eeg_sample,rest,baseline,1,R1_baseline,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,11,264.6818181818182,21.352134234395315,261.0,250.33725921969804,279.02637714393836
+formal_eeg_sample,rest,fatigue_1,2,R2_fatigue1,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,11,270.27272727272725,27.13702603120286,278.0,252.04182512084208,288.5036294246124
+formal_eeg_sample,rest,fatigue_2,3,R3_fatigue2,PVT median RT (ms),pvt_rt_median_ms,increase_supports_fatigue,11,277.27272727272725,29.22786652867742,282.0,257.6371793619137,296.9082751835408
+formal_eeg_sample,rest,baseline,1,R1_baseline,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,11,1.7272727272727273,0.46709936649691375,2.0,1.4134711030261617,2.041074351519293
+formal_eeg_sample,rest,fatigue_1,2,R2_fatigue1,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,11,2.5454545454545454,1.0357254813546264,3.0,1.8496446993395321,3.2412643915695587
+formal_eeg_sample,rest,fatigue_2,3,R3_fatigue2,S-P fatigue score,sp_fatigue_score,increase_supports_fatigue,11,4.0,1.61245154965971,4.0,2.9167403092475572,5.083259690752443
+formal_eeg_sample,rest,baseline,1,R1_baseline,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,11,926.2727272727273,161.60961661305365,917.0,817.7019095313676,1034.8435450140869
+formal_eeg_sample,rest,fatigue_1,2,R2_fatigue1,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,11,900.4545454545455,125.23067805962215,869.5,816.3234311793824,984.5856597297086
+formal_eeg_sample,rest,fatigue_2,3,R3_fatigue2,Stroop median RT (ms),stroop_rt_median_ms,increase_supports_fatigue,11,900.0454545454545,122.44640757193625,951.0,817.784838635404,982.306070455505

@@ -37,3 +37,30 @@
 - Artifacts produced: 完整初稿、代理来源记录、旧稿归档说明、正文口径小修。
 - Verification run: 已运行字符量、污染词、样本量口径和 Git 状态检查；参考文献 DOI 外部接口核验失败，已在草稿参考文献前注明投稿前需二次核验。
 - Remaining risk: 受试者人口学、EEG 设备参数、伦理审批/知情同意信息尚未补充；参考文献仍需按目标期刊格式逐条核验；当前结论仍为初步证据，不能写成实时疲劳检测模型或干预因果结论。
+
+## 2026-06-22：新增数据重跑与 v2 稿更新
+
+### Stage detection
+
+当前阶段为结果刷新后的小论文 `v2` 整合。已完成行为汇总刷新、EEG 审计刷新、正式阶段样本熵重跑、正式样本行为验证重跑和结果打包。
+
+### Artifacts produced
+
+- `02_stage_sample_entropy/data/stage_sample_entropy_formal_v2_*.csv`：v2 正式结果数据表。
+- `02_stage_sample_entropy/notes/stage_sample_entropy_formal_v2_*.md`：v2 结果摘要、统计摘要和行为验证摘要。
+- `05_manuscript/chapters/03_results_formal_v2.md`：v2 结果章节。
+- `05_manuscript/drafts/sample_entropy_atc_fatigue_full_draft_v2.md`：v2 完整论文草稿。
+
+### Key updates
+
+- 正式 `fatigue-ready` 计划样本由 20 条 subject-condition 扩大到 28 条。
+- 正式行为验证样本同步扩大到 28 条 subject-condition。
+- 伪迹剔除后完整 R1-R3 趋势统计样本由 16 条扩大到 23 条。
+- 主结果仍集中在 `midline` 与 `central` ROI；`frontal` 为较弱支持，`parieto_occipital` 仍不稳定。
+- 运动/静息差异仍仅适合探索性表述；完整配对子样本扩大到 5 条，但不足以支持强结论。
+
+### Capability-use audit
+
+- Inputs consumed: `Analysis/01_behavior/data/behavior_session_metrics.csv`、`Analysis/00_audit/data/eeg_file_inventory.csv`、`Analysis/00_audit/data/eeg_behavior_alignment.csv`、`02_stage_sample_entropy/data/stage_entropy_expansion_subject_condition_summary.csv` 及 v2 重跑输出。
+- Verification run: 已核验主脚本冲突修复、脚本可执行性、v2 输出文件完整性、样本量口径和关键统计数字一致性。
+- Remaining risk: v2 仍依赖当前坏道和峰峰值阈值；条件比较配对子样本依然偏小；稿件其余章节尚未逐段按 v2 样本量全文通读润色。

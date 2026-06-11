@@ -2,7 +2,7 @@
 
 ## 输入前缀
 
-`stage_sample_entropy_formal`
+`stage_sample_entropy_formal_v2`
 
 ## 已生成文件
 
