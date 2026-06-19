@@ -11,8 +11,8 @@
 
 ## 关键 R3-R1 行为变化
 
-- PVT median RT (ms)：n=20，R3-R1 均值=16.250，95% CI [3.659, 28.841]，上升 12/20，Wilcoxon p=0.0144
-- S-P fatigue score：n=20，R3-R1 均值=2.250，95% CI [1.664, 2.836]，上升 18/20，Wilcoxon p=0.0002
+- PVT median RT (ms)：n=10，R3-R1 均值=32.150，95% CI [12.503, 51.797]，上升 8/10，Wilcoxon p=0.0098
+- S-P fatigue score：n=10，R3-R1 均值=2.700，95% CI [1.805, 3.595]，上升 10/10，Wilcoxon p=0.0020
 
 ## 写作口径
 
